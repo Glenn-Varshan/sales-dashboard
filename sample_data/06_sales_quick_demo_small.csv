@@ -1,0 +1,444 @@
+order_id,order_date,customer_id,customer_name,city,product_id,product_name,category,quantity,unit_price,discount_pct,order_status,cancellation_reason,payment_method
+DEMO-100208,2026-11-23 14:09:45,C1033,Divya Joshi,Mumbai,P028,Productivity Planner,Books,1,299.0,10.0,Delivered,,UPI
+DEMO-100090,2026-11-16 11:07:18,C1115,Maria Krishnan,Bengaluru,P028,Productivity Planner,Books,2,299.0,0.0,Delivered,,UPI
+DEMO-100078,2026-12-06 12:53:27,C1109,Vivaan Patel,Hyderabad,P013,Non-stick Cookware Set,Home & Kitchen,1,2799.0,0.0,Delivered,,UPI
+DEMO-100177,2026-11-30 15:23:59,C1075,Lakshmi Singh,Delhi,P023,Badminton Racket Pair,Sports & Fitness,1,1999.0,10.0,Delivered,,Cash on Delivery
+DEMO-100023,2026-12-04 21:24:41,C1115,Maria Krishnan,Bengaluru,P015,Cotton Bedsheet Set,Home & Kitchen,1,1299.0,15.0,Delivered,,Credit Card
+DEMO-100057,2026-12-01 08:07:31,C1025,Harini Verma,Chennai,P023,Badminton Racket Pair,Sports & Fitness,1,1899.05,15.0,Delivered,,Net Banking
+DEMO-100130,2026-12-13 18:10:09,C1105,Harini Singh,Jaipur,P002,Smart Watch Active,Electronics,1,3999.0,0.0,Shipped,,UPI
+DEMO-100221,2026-11-17 15:47:51,C1037,Aditya Bose,Chennai,P028,Productivity Planner,Books,3,299.0,0.0,Cancelled,Found cheaper elsewhere,Credit Card
+DEMO-100288,2026-12-09 18:48:09,C1052,Vivaan Pillai,Pune,P011,Hooded Sweatshirt,Fashion,2,,20.0,Delivered,,UPI
+DEMO-100101,2026-11-26 13:22:21,C1073,Deepa Pillai,Chennai,P016,LED Desk Lamp,Home & Kitchen,1,799.0,15.0,Delivered,,UPI
+DEMO-100018,2026-11-30 12:31:23,C1037,Aditya Bose,Chennai,P009,Running Shoes Flex,Fashion,1,2999.0,0.0,Returned,,UPI
+DEMO-100200,2026-12-06 15:34:17,C1037,Aditya Bose,Chennai,P023,Badminton Racket Pair,Sports & Fitness,3,1899.05,0.0,Delivered,,Debit Card
+DEMO-100158,2026-11-21 19:16:03,C1069,Imran Bose,Hyderabad,P001,Wireless Earbuds Pro,Electronics,1,2499.0,10.0,Delivered,,Debit Card
+DEMO-100203,2026-11-28 12:14:35,C1113,Joseph Nair,Hyderabad,P026,Data Science Handbook,Books,2,899.0,0.0,Delivered,,Cash on Delivery
+DEMO-100267,2026-12-13 10:32:36,C1090,Nisha Rao,Hyderabad,P013,Non-stick Cookware Set,Home & Kitchen,2,2659.05,10.0,Pending,,Debit Card
+DEMO-100138,2026-11-20 09:29:34,C1114,Rohan Krishnan,Hyderabad,P002,Smart Watch Active,Electronics,1,4198.95,15.0,Pending,,Credit Card
+DEMO-100042,2026-12-09 10:26:07,C1003,Deepa Joshi,Pune,P021,Yoga Mat Premium,Sports & Fitness,1,999.0,5.0,???,,UPI
+DEMO-100163,2026-11-20 12:18:30,C1109,Vivaan Patel,Hyderabad,P002,Smart Watch Active,Electronics,1,4198.95,0.0,Delivered,,UPI
+DEMO-100060,2026-11-18 21:57:42,C1059,Lakshmi Krishnan,Mumbai,P013,Non-stick Cookware Set,Home & Kitchen,1,2938.95,0.0,Cancelled,Payment issue,Net Banking
+DEMO-100064,2026-11-17 15:39:13,C1006,Harini Reddy,Kolkata,P002,Smart Watch Active,Electronics,1,3999.0,0.0,Delivered,,Debit Card
+DEMO-100101,2026-11-26 13:22:21,C1073,Deepa Pillai,Chennai,P002,Smart Watch Active,Electronics,1,3999.0,15.0,Delivered,,UPI
+DEMO-100005,2026-12-05 15:28:48,C1012,Rohan Reddy,Jaipur,P010,Leather Wallet,Fashion,1,854.05,15.0,Cancelled,Ordered by mistake,Debit Card
+DEMO-100243,2026-12-12 17:12:13,C1112,Aarav Gupta,Bengaluru,P002,Smart Watch Active,Electronics,1,3999.0,10.0,Pending,,Credit Card
+DEMO-100033,2026-11-16 14:32:09,C1052,Vivaan Pillai,Pune,P020,Perfume Gift Set,Beauty,2,1804.05,10.0,Delivered,,Credit Card
+DEMO-100086,2026-12-05 08:52:06,C1012,Rohan Reddy,Jaipur,P018,Herbal Shampoo 500ml,Beauty,2,399.0,0.0,Delivered,,UPI
+DEMO-100277,2026-12-06 14:50:24,C1037,Aditya Bose,Chennai,P011,Hooded Sweatshirt,Fashion,2,1573.95,0.0,Delivered,,Net Banking
+DEMO-100251,2026-12-04 11:08:23,C1072,Harini Krishnan,Mumbai,P023,Badminton Racket Pair,Sports & Fitness,2,1999.0,5.0,Shipped,,UPI
+DEMO-100086,2026-12-05 08:52:06,C1012,Rohan Reddy,Jaipur,P014,Air Fryer 4L,Home & Kitchen,1,5499.0,0.0,Delivered,,UPI
+DEMO-100016,2026-12-09 10:15:10,C1052,Vivaan Pillai,Pune,P023,Badminton Racket Pair,Sports & Fitness,1,1999.0,5.0,Delivered,,Debit Card
+DEMO-100284,2026-12-06 19:03:08,C1073,Deepa Pillai,Chennai,P021,Yoga Mat Premium,Sports & Fitness,3,949.05,0.0,Delivered,,Credit Card
+DEMO-100113,2026-12-12 17:01:43,C1023,Fatima Verma,Chennai,P027,Kids Story Collection,Books,2,449.0,0.0,Cancelled,Changed mind,Debit Card
+DEMO-100051,2026-11-29 22:55:41,C1109,Vivaan Patel,Hyderabad,P018,Herbal Shampoo 500ml,Beauty,1,399.0,0.0,Delivered,,Debit Card
+DEMO-100009,2026-11-15 18:19:27,C1063,Deepa Gupta,Ahmedabad,P023,Badminton Racket Pair,Sports & Fitness,2,2098.95,5.0,Delivered,,Credit Card
+DEMO-100147,2026-11-29 11:03:43,C1077,Kavya Krishnan,Ahmedabad,P023,Badminton Racket Pair,Sports & Fitness,2,1899.05,0.0,Delivered,,Credit Card
+DEMO-100296,2026-12-04 15:52:17,C1012,Rohan Reddy,Jaipur,P010,Leather Wallet,Fashion,2,943.95,0.0,Returned,,UPI
+DEMO-100271,2026-11-23 13:33:45,C1118,Ishaan Kumar,Kochi,P002,Smart Watch Active,Electronics,1,3799.05,0.0,Delivered,,Credit Card
+DEMO-100245,2026-11-20 13:38:25,C1037,Aditya Bose,Chennai,P002,Smart Watch Active,Electronics,1,4198.95,5.0,Delivered,,Wallet
+DEMO-100116,2026-12-05 12:05:24,C1037,Aditya Bose,Chennai,P001,Wireless Earbuds Pro,Electronics,2,2623.95,15.0,Delivered,,Cash on Delivery
+DEMO-100163,2026-11-20 12:18:30,C1109,Vivaan Patel,Hyderabad,P009,Running Shoes Flex,Fashion,2,2999.0,0.0,Delivered,,UPI
+DEMO-100070,2026-12-12 09:11:23,C1016,Fatima Reddy,Chennai,P013,Non-stick Cookware Set,Home & Kitchen,1,2938.95,5.0,Pending,,Wallet
+DEMO-100172,2026-11-22 10:07:53,C1109,Vivaan Patel,Hyderabad,P004,Power Bank 20000mAh,Electronics,3,1424.05,0.0,Delivered,,UPI
+DEMO-100124,2026-11-30 12:19:52,C1052,Vivaan Pillai,Pune,P002,Smart Watch Active,Electronics,2,3999.0,0.0,Shipped,,Credit Card
+DEMO-100269,2026-11-24 14:54:50,C1052,Vivaan Pillai,Pune,P006,Mechanical Keyboard,Electronics,1,3299.0,150.0,Delivered,,UPI
+DEMO-100228,2026-11-30 10:12:46,C1019,Nisha Patel,Kochi,P028,Productivity Planner,Books,2,299.0,10.0,Delivered,,Cash on Delivery
+DEMO-100266,2026-11-17 17:29:56,C1037,Aditya Bose,Chennai,P002,Smart Watch Active,Electronics,1,3999.0,20.0,Returned,,Credit Card
+DEMO-100071,2026-11-26 18:22:48,C1059,Lakshmi Krishnan,Mumbai,P006,Mechanical Keyboard,Electronics,2,3299.0,10.0,Pending,,Cash on Delivery
+DEMO-100186,2026-11-18 17:07:48,C1003,Deepa Joshi,Pune,P011,Hooded Sweatshirt,Fashion,2,1424.05,0.0,Returned,,Credit Card
+DEMO-100169,2026-12-12 16:12:08,C1073,Deepa Pillai,Chennai,P008,Slim Fit Jeans,Fashion,2,1799.0,0.0,Shipped,,UPI
+DEMO-100175,2026-11-28 22:00:11,C1017,Maria Singh,Bengaluru,P013,Non-stick Cookware Set,Home & Kitchen,1,2659.05,5.0,Delivered,,UPI
+DEMO-100097,2026-11-15 18:28:38,C1039,Maria Nair,Jaipur,P021,Yoga Mat Premium,Sports & Fitness,2,1048.95,10.0,Delivered,,UPI
+DEMO-100241,2026-12-11 22:37:27,C1012,Rohan Reddy,Jaipur,P013,Non-stick Cookware Set,Home & Kitchen,1,2799.0,15.0,Shipped,,Credit Card
+DEMO-100080,2026-12-07 10:47:06,C1106,Joseph Gupta,Pune,P004,Power Bank 20000mAh,Electronics,2,1424.05,0.0,Delivered,,Credit Card
+DEMO-100230,2026-12-03 16:35:29,C1071,Vivaan Krishnan,Jaipur,P001,Wireless Earbuds Pro,Electronics,1,2374.05,15.0,Delivered,,Debit Card
+DEMO-100222,2026-12-10 14:54:14,C1037,Aditya Bose,Chennai,P016,LED Desk Lamp,Home & Kitchen,3,799.0,0.0,Delivered,,UPI
+DEMO-100274,2026-12-04 08:57:04,C1046,Deepa Nair,Delhi,P023,Badminton Racket Pair,Sports & Fitness,2,1899.05,20.0,Delivered,,Debit Card
+DEMO-100240,2026-11-30 22:57:03,C1054,Karthik Mehta,Chennai,P009,Running Shoes Flex,Fashion,2,3148.95,0.0,Delivered,,UPI
+DEMO-100030,2026-12-02 21:29:38,C1095,Ishaan Singh,Chennai,P018,Herbal Shampoo 500ml,Beauty,3,418.95,0.0,Delivered,,UPI
+DEMO-100251,2026-12-04 11:08:23,C1072,Harini Krishnan,Mumbai,P004,Power Bank 20000mAh,Electronics,1,1424.05,5.0,Shipped,,UPI
+DEMO-100195,2026-12-11 09:11:53,C1095,Ishaan Singh,Chennai,P004,Power Bank 20000mAh,Electronics,1,1573.95,15.0,Shipped,,UPI
+DEMO-100112,2026-11-25 09:41:02,C1114,Rohan Krishnan,Hyderabad,P018,Herbal Shampoo 500ml,Beauty,3,399.0,0.0,Delivered,,Credit Card
+DEMO-100276,2026-12-07 15:25:25,C1052,Vivaan Pillai,Pune,P006,Mechanical Keyboard,Electronics,1,3134.05,10.0,Delivered,,Debit Card
+DEMO-100062,2026-12-05 08:25:52,C1012,Rohan Reddy,Jaipur,P004,Power Bank 20000mAh,Electronics,1,1499.0,0.0,Cancelled,Ordered by mistake,UPI
+DEMO-100218,2026-11-19 13:05:20,C1037,Aditya Bose,Chennai,P002,Smart Watch Active,Electronics,1,3999.0,0.0,DELIVERED,,UPI
+DEMO-100260,2026-12-08 11:41:59,C1054,Karthik Mehta,Chennai,P013,Non-stick Cookware Set,Home & Kitchen,1,2799.0,0.0,Delivered,,Cash on Delivery
+DEMO-100297,2026-11-18 20:21:25,C1115,Maria Krishnan,Bengaluru,P007,Cotton Crew T-Shirt,Fashion,2,569.05,10.0,Delivered,,UPI
+DEMO-100062,2026-12-05 08:25:52,C1012,Rohan Reddy,Jaipur,P004,Power Bank 20000mAh,Electronics,1,1499.0,0.0,Cancelled,Ordered by mistake,UPI
+DEMO-100024,2026-12-09 15:02:36,C1031,Aditya Krishnan,Pune,P021,Yoga Mat Premium,Sports & Fitness,2,999.0,20.0,Delivered,,UPI
+DEMO-100214,2026-11-21 10:00:13,C1118,Ishaan Kumar,Kochi,P021,Yoga Mat Premium,Sports & Fitness,1,1048.95,5.0,Returned,,Credit Card
+DEMO-100232,2026-11-29 17:17:21,C1063,Deepa Gupta,Ahmedabad,P010,Leather Wallet,Fashion,2,943.95,0.0,Delivered,,UPI
+DEMO-100157,2026-12-12 21:24:56,C1094,Priya Sharma,Delhi,P028,Productivity Planner,Books,1,313.95,5.0,Shipped,,Net Banking
+DEMO-100053,2026-11-25 18:54:04,C1086,Arjun Menon,Delhi,P013,Non-stick Cookware Set,Home & Kitchen,1,2938.95,0.0,Shipped,,Cash on Delivery
+DEMO-100104,2026-11-29 13:14:26,C1052,Vivaan Pillai,Pune,P013,Non-stick Cookware Set,Home & Kitchen,2,2799.0,5.0,Delivered,,Credit Card
+DEMO-100085,2026-11-30 17:27:16,C1099,Sneha Singh,Chennai,P013,Non-stick Cookware Set,Home & Kitchen,1,2799.0,0.0,Returned,,UPI
+DEMO-100098,2026-11-21 21:00:55,C1072,Harini Krishnan,Mumbai,P023,Badminton Racket Pair,Sports & Fitness,2,1899.05,0.0,Delivered,,Cash on Delivery
+DEMO-100183,2026-11-29 11:07:23,C1063,Deepa Gupta,Ahmedabad,P021,Yoga Mat Premium,Sports & Fitness,1,999.0,0.0,Shipped,,Net Banking
+DEMO-100220,2026-11-16 13:50:59,C1114,Rohan Krishnan,Hyderabad,P016,LED Desk Lamp,Home & Kitchen,1,799.0,20.0,Returned,,UPI
+DEMO-100017,2026-11-18 16:08:09,C1024,Meera Shetty,Mumbai,P025,Bestseller Fiction Novel,Books,1,349.0,0.0,Delivered,,Cash on Delivery
+DEMO-100272,2026-12-10 22:18:00,C1009,Sneha Shetty,Mumbai,P004,Power Bank 20000mAh,Electronics,1,1573.95,5.0,Delivered,,Cash on Delivery
+DEMO-100051,2026-11-29 22:55:41,C1109,Vivaan Patel,Hyderabad,P020,Perfume Gift Set,Beauty,1,1804.05,0.0,Delivered,,Debit Card
+DEMO-100065,2026-11-23 21:52:10,C1037,Aditya Bose,Chennai,P028,Productivity Planner,Books,1,284.05,20.0,Delivered,,Credit Card
+DEMO-100259,2026-11-29 13:07:44,C1087,Naveen Verma,Ahmedabad,P002,Smart Watch Active,Electronics,1,3799.05,10.0,DELIVERED,,Debit Card
+DEMO-100251,2026-12-04 11:08:23,C1072,Harini Krishnan,Mumbai,P011,Hooded Sweatshirt,Fashion,3,1499.0,5.0,Shipped,,UPI
+DEMO-100143,2026-12-08 20:33:03,C1052,Vivaan Pillai,Pune,P016,LED Desk Lamp,Home & Kitchen,1,799.0,10.0,Pending,,Wallet
+DEMO-100027,2026-11-16 08:54:58,C1010,Maria Thomas,Hyderabad,P016,LED Desk Lamp,Home & Kitchen,1,838.95,0.0,Pending,,UPI
+DEMO-100102,2026-11-28 09:07:47,C1052,Vivaan Pillai,Pune,P022,Adjustable Dumbbell Set,Sports & Fitness,1,4499.0,10.0,Delivered,,UPI
+DEMO-100095,2026-12-08 16:40:55,C1109,Vivaan Patel,Hyderabad,P022,Adjustable Dumbbell Set,Sports & Fitness,1,4274.05,0.0,Delivered,,UPI
+DEMO-100145,2026-12-13 18:06:28,C1012,Rohan Reddy,Jaipur,P023,Badminton Racket Pair,Sports & Fitness,2,1999.0,0.0,Pending,,Debit Card
+DEMO-100018,2026-11-30 12:31:23,C1037,Aditya Bose,Chennai,P004,Power Bank 20000mAh,Electronics,1,1499.0,0.0,Returned,,UPI
+DEMO-100179,2026-12-13 09:17:33,C1031,Aditya Krishnan,Pune,P002,Smart Watch Active,Electronics,1,3799.05,0.0,Shipped,,Credit Card
+DEMO-100105,2026-11-29 18:31:44,C1093,Imran Mehta,Bengaluru,P006,Mechanical Keyboard,Electronics,1,3463.95,20.0,Cancelled,Ordered by mistake,Debit Card
+DEMO-100231,2026-11-25 12:55:50,C1025,Harini Verma,Chennai,P010,Leather Wallet,Fashion,2,943.95,10.0,Delivered,,UPI
+DEMO-100193,2026-11-16 16:05:04,C1036,Lakshmi Bose,Bengaluru,P001,Wireless Earbuds Pro,Electronics,2,2499.0,0.0,Delivered,,Cash on Delivery
+DEMO-100164,2026-11-15 11:33:53,C1020,Diya Joshi,Mumbai,P006,Mechanical Keyboard,Electronics,2,3134.05,10.0,Delivered,,Credit Card
+DEMO-100094,2026-11-25 10:32:01,C1037,Aditya Bose,Chennai,P013,Non-stick Cookware Set,Home & Kitchen,1,2799.0,5.0,Shipped,,UPI
+DEMO-100142,2026-11-28 11:33:36,C1012,Rohan Reddy,Jaipur,P027,Kids Story Collection,Books,1,449.0,5.0,Delivered,,Cash on Delivery
+DEMO-100095,2026-12-08 16:40:55,C1109,Vivaan Patel,Hyderabad,P013,Non-stick Cookware Set,Home & Kitchen,1,2799.0,0.0,Delivered,,UPI
+DEMO-100212,2026-12-10 12:52:48,C1052,Vivaan Pillai,Pune,P012,Stainless Steel Bottle,Home & Kitchen,1,616.55,15.0,Shipped,,UPI
+DEMO-100244,2026-11-15 17:06:34,C1074,Arjun Verma,Bengaluru,P002,Smart Watch Active,Electronics,1,3799.05,0.0,Delivered,,UPI
+DEMO-100063,2026-12-11 10:08:25,C1037,Aditya Bose,Chennai,P023,Badminton Racket Pair,Sports & Fitness,1,0,0.0,Pending,,UPI
+DEMO-100171,2026-11-28 22:58:52,C1003,Deepa Joshi,Pune,P018,Herbal Shampoo 500ml,Beauty,1,399.0,15.0,Delivered,,Cash on Delivery
+DEMO-100288,2026-12-09 18:48:09,C1052,Vivaan Pillai,Pune,P023,Badminton Racket Pair,Sports & Fitness,3,2098.95,20.0,Delivered,,UPI
+DEMO-100110,2026-11-19 20:07:23,C1063,Deepa Gupta,Ahmedabad,P024,Resistance Band Kit,Sports & Fitness,1,699.0,0.0,Delivered,,UPI
+DEMO-100159,2026-12-10 10:43:12,C1073,Deepa Pillai,Chennai,P016,LED Desk Lamp,Home & Kitchen,2,799.0,5.0,Delivered,,Debit Card
+DEMO-100244,2026-11-15 17:06:34,C1074,Arjun Verma,Bengaluru,P006,Mechanical Keyboard,Electronics,1,3299.0,0.0,Delivered,,UPI
+DEMO-100099,2026-12-11 13:38:55,C1118,Ishaan Kumar,Kochi,P028,Productivity Planner,Books,3,299.0,0.0,Cancelled,Out of stock,UPI
+DEMO-100047,2026-11-26 16:35:08,C1037,Aditya Bose,Chennai,P004,Power Bank 20000mAh,Electronics,2,1573.95,5.0,Cancelled,Out of stock,UPI
+DEMO-100250,2026-12-10 14:09:12,C1118,Ishaan Kumar,Kochi,P004,Power Bank 20000mAh,Electronics,2,1499.0,10.0,Returned,,Credit Card
+DEMO-100133,2026-12-05 22:42:32,C1027,Swathi Patel,Delhi,P002,Smart Watch Active,Electronics,2,4198.95,5.0,Delivered,,UPI
+DEMO-100292,2026-12-13 17:15:25,C1037,Aditya Bose,Chennai,P002,Smart Watch Active,Electronics,1,3799.05,20.0,Shipped,,Cash on Delivery
+DEMO-100149,2026-11-30 15:03:17,C1073,Deepa Pillai,Chennai,P002,Smart Watch Active,Electronics,1,4198.95,0.0,Cancelled,Out of stock,Credit Card
+DEMO-100255,2026-11-26 18:47:19,C1109,Vivaan Patel,Hyderabad,P006,Mechanical Keyboard,Electronics,2,3463.95,5.0,Returned,,UPI
+DEMO-100286,2026-11-27 10:39:26,C1017,Maria Singh,Bengaluru,P028,Productivity Planner,Books,2,299.0,0.0,Pending,,Cash on Delivery
+DEMO-100287,2026-11-15 21:21:33,C1074,Arjun Verma,Bengaluru,P023,Badminton Racket Pair,Sports & Fitness,1,2098.95,0.0,Delivered,,Debit Card
+DEMO-100092,2026-12-13 09:16:00,C1052,Vivaan Pillai,Pune,P002,Smart Watch Active,Electronics,1,3999.0,10.0,Pending,,Credit Card
+DEMO-100139,2026-11-25 20:50:31,C1073,Deepa Pillai,Chennai,P017,Vitamin C Face Serum,Beauty,2,549.0,0.0,Delivered,,Credit Card
+DEMO-100271,2026-11-23 13:33:45,C1118,Ishaan Kumar,Kochi,P004,Power Bank 20000mAh,Electronics,3,1499.0,0.0,Delivered,,Credit Card
+DEMO-100236,2026-12-13 17:16:52,C1052,Vivaan Pillai,Pune,P013,Non-stick Cookware Set,Home & Kitchen,1,2799.0,0.0,Shipped,,Cash on Delivery
+DEMO-100107,2026-12-05 17:12:38,C1074,Arjun Verma,Bengaluru,P013,Non-stick Cookware Set,Home & Kitchen,1,2659.05,0.0,Delivered,,UPI
+DEMO-100034,2026-11-18 21:03:22,C1102,Karthik Das,Mumbai,P018,Herbal Shampoo 500ml,Beauty,1,399.0,0.0,Delivered,,Net Banking
+DEMO-100260,2026-12-08 11:41:59,C1054,Karthik Mehta,Chennai,P023,Badminton Racket Pair,Sports & Fitness,2,1999.0,0.0,Delivered,,Cash on Delivery
+DEMO-100072,2026-11-30 15:10:21,C1073,Deepa Pillai,Chennai,P002,Smart Watch Active,Electronics,1,3999.0,0.0,Delivered,,Debit Card
+DEMO-100048,2026-11-25 16:26:29,C1022,Fatima Iyer,Mumbai,P006,Mechanical Keyboard,Electronics,1,3463.95,10.0,Delivered,,UPI
+DEMO-100073,2026-11-16 11:39:14,C1115,Maria Krishnan,Bengaluru,P013,Non-stick Cookware Set,Home & Kitchen,1,2799.0,0.0,Delivered,,UPI
+DEMO-100080,2026-12-07 10:47:06,C1106,Joseph Gupta,Pune,P002,Smart Watch Active,Electronics,1,3999.0,0.0,Delivered,,Credit Card
+DEMO-100054,2026-11-29 21:13:15,C1012,Rohan Reddy,Jaipur,P007,Cotton Crew T-Shirt,Fashion,1,628.95,10.0,Pending,,Net Banking
+DEMO-100127,2026-11-26 18:44:58,C1035,Karthik Khan,Chennai,P026,Data Science Handbook,Books,1,943.95,0.0,Delivered,,Net Banking
+DEMO-100226,2026-12-10 14:06:10,C1010,Maria Thomas,Hyderabad,P023,Badminton Racket Pair,Sports & Fitness,1,1899.05,0.0,Shipped,,UPI
+DEMO-100203,2026-11-28 12:14:35,C1113,Joseph Nair,Hyderabad,P028,Productivity Planner,Books,1,299.0,0.0,Delivered,,Cash on Delivery
+DEMO-100039,2026-12-02 14:46:19,C1081,Kavya Khan,Pune,P013,Non-stick Cookware Set,Home & Kitchen,1,2659.05,0.0,Delivered,,Net Banking
+DEMO-100088,2026-11-18 11:06:06,C1005,Fatima Krishnan,Mumbai,P015,Cotton Bedsheet Set,Home & Kitchen,3,1299.0,5.0,Delivered,,Credit Card
+DEMO-100044,2026-11-30 10:40:51,C1025,Harini Verma,Chennai,P009,Running Shoes Flex,Fashion,1,2999.0,0.0,Delivered,,Debit Card
+DEMO-100115,2026-12-13 19:47:44,C1012,Rohan Reddy,Jaipur,P028,Productivity Planner,Books,1,299.0,15.0,Shipped,,Credit Card
+DEMO-100161,2026-12-07 13:45:39,C1008,Swathi Gupta,Ahmedabad,P004,Power Bank 20000mAh,Electronics,2,1424.05,0.0,Delivered,,UPI
+DEMO-100072,2026-11-30 15:10:21,C1073,Deepa Pillai,Chennai,P016,LED Desk Lamp,Home & Kitchen,1,759.05,0.0,Delivered,,Debit Card
+DEMO-100133,2026-12-05 22:42:32,C1027,Swathi Patel,Delhi,P007,Cotton Crew T-Shirt,Fashion,2,599.0,5.0,Delivered,,UPI
+DEMO-100021,2026-12-13 21:51:36,C1092,Rohan Rao,Kochi,P023,Badminton Racket Pair,Sports & Fitness,1,1899.05,5.0,???,,UPI
+DEMO-100073,2026-11-16 11:39:14,C1115,Maria Krishnan,Bengaluru,P010,Leather Wallet,Fashion,1,854.05,0.0,Delivered,,UPI
+DEMO-100220,2026-11-16 13:50:59,C1114,Rohan Krishnan,Hyderabad,P013,Non-stick Cookware Set,Home & Kitchen,1,2659.05,20.0,Returned,,UPI
+DEMO-100148,2026-11-28 18:39:29,C1115,Maria Krishnan,Bengaluru,P004,Power Bank 20000mAh,Electronics,2,1499.0,5.0,Delivered,,Debit Card
+DEMO-100076,2026-11-24 16:52:35,C1009,Sneha Shetty,Mumbai,P024,Resistance Band Kit,Sports & Fitness,1,699.0,0.0,Delivered,,UPI
+DEMO-100272,2026-12-10 22:18:00,C1009,Sneha Shetty,Mumbai,P022,Adjustable Dumbbell Set,Sports & Fitness,1,4499.0,5.0,Delivered,,Cash on Delivery
+DEMO-100085,2026-11-30 17:27:16,C1099,Sneha Singh,Chennai,P013,Non-stick Cookware Set,Home & Kitchen,1,2799.0,0.0,Returned,,UPI
+DEMO-100160,2026-12-05 19:04:47,C1017,Maria Singh,Bengaluru,P026,Data Science Handbook,Books,2,943.95,0.0,Delivered,,UPI
+DEMO-100234,2026-11-15 22:41:01,C1052,Vivaan Pillai,Pune,P004,Power Bank 20000mAh,Electronics,1,1499.0,5.0,Delivered,,Credit Card
+DEMO-100286,2026-11-27 10:39:26,C1017,Maria Singh,Bengaluru,P024,Resistance Band Kit,Sports & Fitness,3,699.0,0.0,Pending,,Cash on Delivery
+DEMO-100263,2026-11-24 10:17:46,C1074,Arjun Verma,Bengaluru,P007,Cotton Crew T-Shirt,Fashion,3,599.0,0.0,Pending,,Debit Card
+DEMO-100218,2026-11-19 13:05:20,C1037,Aditya Bose,Chennai,P023,Badminton Racket Pair,Sports & Fitness,1,2098.95,0.0,Delivered,,UPI
+DEMO-100151,2026-11-15 17:29:52,C1037,Aditya Bose,Chennai,P006,Mechanical Keyboard,Electronics,1,3299.0,0.0,Delivered,,Credit Card
+DEMO-100185,2026-11-26 12:18:04,C1043,Divya Reddy,Bengaluru,P006,Mechanical Keyboard,Electronics,2,3463.95,0.0,Delivered,,Cash on Delivery
+DEMO-100257,not available,C1052,Vivaan Pillai,Pune,P004,Power Bank 20000mAh,Electronics,3,1499.0,0.0,Delivered,,UPI
+DEMO-100053,2026-11-25 18:54:04,C1086,Arjun Menon,Delhi,P028,Productivity Planner,Books,3,313.95,0.0,Shipped,,Cash on Delivery
+DEMO-100215,2026-11-26 19:21:35,C1109,Vivaan Patel,Hyderabad,P028,Productivity Planner,Books,1,284.05,5.0,Shipped,,Cash on Delivery
+DEMO-100106,2026-12-02 19:01:53,C1023,Fatima Verma,Chennai,P024,Resistance Band Kit,Sports & Fitness,2,733.95,0.0,Delivered,,UPI
+DEMO-100208,2026-11-23 14:09:45,C1033,Divya Joshi,Mumbai,P001,Wireless Earbuds Pro,Electronics,1,2499.0,10.0,Delivered,,UPI
+DEMO-100051,2026-11-29 22:55:41,C1109,Vivaan Patel,Hyderabad,P007,Cotton Crew T-Shirt,Fashion,1,599.0,0.0,Delivered,,Debit Card
+DEMO-100183,2027-03-15 10:00:00,C1063,Deepa Gupta,Ahmedabad,P005,4K Action Camera,Electronics,1,8999.0,0.0,Shipped,,Net Banking
+DEMO-100217,2026-12-12 17:26:52,C1025,Harini Verma,Chennai,P011,Hooded Sweatshirt,Fashion,1,1499.0,0.0,Shipped,,UPI
+DEMO-100119,2026-12-03 16:17:53,C1083,Diya Verma,Ahmedabad,P003,Bluetooth Speaker Mini,Electronics,1,1799.0,5.0,Delivered,,Credit Card
+DEMO-100278,2026-12-10 18:43:59,C1083,Diya Verma,Ahmedabad,P002,Smart Watch Active,Electronics,1,3799.05,0.0,Delivered,,UPI
+DEMO-100178,2026-11-30 08:21:45,C1052,Vivaan Pillai,Pune,P023,Badminton Racket Pair,Sports & Fitness,1,1999.0,15.0,Delivered,,Cash on Delivery
+DEMO-100253,2026-11-26 12:28:41,C1109,Vivaan Patel,Hyderabad,P028,Productivity Planner,Books,1,299.0,0.0,Delivered,,Cash on Delivery
+DEMO-100031,2027-03-15 10:00:00,C1093,Imran Mehta,Bengaluru,P002,Smart Watch Active,Electronics,1,3999.0,15.0,Pending,,UPI
+DEMO-100087,2026-12-13 17:36:08,C1074,Arjun Verma,Bengaluru,P002,Smart Watch Active,Electronics,1,3999.0,0.0,Shipped,,UPI
+DEMO-100067,2026-11-30 12:15:31,C1037,Aditya Bose,Chennai,P004,Power Bank 20000mAh,Electronics,1,1499.0,0.0,Delivered,,Credit Card
+DEMO-100246,2026-12-11 15:07:33,C1015,Imran Kumar,Kolkata,P023,Badminton Racket Pair,Sports & Fitness,1,1999.0,0.0,Shipped,,UPI
+DEMO-100168,2026-11-17 16:25:08,C1037,Aditya Bose,Chennai,P002,Smart Watch Active,Electronics,1,3999.0,0.0,Delivered,,UPI
+DEMO-100020,2026-11-28 20:41:12,C1074,Arjun Verma,Bengaluru,P005,4K Action Camera,Electronics,1,8999.0,0.0,Returned,,Debit Card
+DEMO-100069,2026-12-04 18:18:33,C1062,Kavya Shetty,Mumbai,P028,Productivity Planner,Books,1,299.0,5.0,Pending,,Net Banking
+DEMO-100264,2026-12-09 08:55:03,C1037,Aditya Bose,Chennai,P007,Cotton Crew T-Shirt,Fashion,2,599.0,0.0,Delivered,,UPI
+DEMO-100289,2026-11-30 16:35:18,C1105,Harini Singh,Jaipur,P012,Stainless Steel Bottle,Home & Kitchen,1,681.45,5.0,Pending,,UPI
+DEMO-100113,2026-12-12 17:01:43,C1023,Fatima Verma,Chennai,P002,Smart Watch Active,Electronics,2,4198.95,0.0,Cancelled,Changed mind,Debit Card
+DEMO-100219,2026-11-22 20:54:36,C1053,Ishaan Sharma,Bengaluru,P009,Running Shoes Flex,Fashion,1,2999.0,0.0,Delivered,,UPI
+DEMO-100206,2026-12-05 21:06:39,C1037,Aditya Bose,Chennai,P013,Non-stick Cookware Set,Home & Kitchen,1,2659.05,0.0,Shipped,,Debit Card
+DEMO-100058,2026-11-25 10:35:03,C1074,Arjun Verma,Bengaluru,P002,Smart Watch Active,Electronics,1,3999.0,0.0,Delivered,,UPI
+DEMO-100079,2026-12-11 18:17:42,,Lakshmi Singh,Delhi,P023,Badminton Racket Pair,Sports & Fitness,3,1999.0,20.0,Pending,,UPI
+DEMO-100129,2026-11-28 13:01:07,C1063,Deepa Gupta,Ahmedabad,P002,Smart Watch Active,Electronics,1,3799.05,10.0,Delivered,,Debit Card
+DEMO-100163,2026-11-20 12:18:30,C1109,Vivaan Patel,Hyderabad,P009,Running Shoes Flex,Fashion,2,2999.0,0.0,Delivered,,UPI
+DEMO-100034,2026-11-18 21:03:22,C1102,Karthik Das,Mumbai,P002,Smart Watch Active,Electronics,2,3999.0,0.0,Delivered,,Net Banking
+DEMO-100093,2026-11-28 20:28:28,C1028,Sneha Gupta,Kolkata,P002,Smart Watch Active,Electronics,1,3999.0,0.0,Delivered,,Net Banking
+DEMO-100215,2026-11-26 19:21:35,C1109,Vivaan Patel,Hyderabad,P022,Adjustable Dumbbell Set,Sports & Fitness,1,4499.0,5.0,Shipped,,Cash on Delivery
+DEMO-100114,2026-11-20 19:00:26,C1074,Arjun Verma,Bengaluru,P001,Wireless Earbuds Pro,Electronics,1,2499.0,5.0,Pending,,Cash on Delivery
+DEMO-100088,2026-11-18 11:06:06,C1005,Fatima Krishnan,Mumbai,P013,Non-stick Cookware Set,Home & Kitchen,1,2799.0,5.0,Delivered,,Credit Card
+DEMO-100038,2026-12-02 08:20:45,C1037,Aditya Bose,Chennai,P002,Smart Watch Active,Electronics,1,3999.0,0.0,Delivered,,Credit Card
+DEMO-100250,2026-12-10 14:09:12,C1118,Ishaan Kumar,Kochi,P002,Smart Watch Active,Electronics,1,3999.0,10.0,Returned,,Credit Card
+DEMO-100124,2026-11-30 12:19:52,C1052,Vivaan Pillai,Pune,P028,Productivity Planner,Books,2,299.0,0.0,Shipped,,Credit Card
+DEMO-100298,2026-12-09 08:21:14,C1118,Ishaan Kumar,Kochi,P015,Cotton Bedsheet Set,Home & Kitchen,2,1299.0,0.0,Delivered,,UPI
+DEMO-100196,2026-12-03 14:48:41,C1050,Harini Menon,Delhi,P023,Badminton Racket Pair,Sports & Fitness,2,1899.05,5.0,Pending,,Cash on Delivery
+DEMO-100263,2026-11-24 10:17:46,C1074,Arjun Verma,Bengaluru,P002,Smart Watch Active,Electronics,1,3999.0,0.0,Pending,,Debit Card
+DEMO-100134,2026-11-24 14:01:11,C1077,Kavya Krishnan,Ahmedabad,P004,Power Bank 20000mAh,Electronics,1,1424.05,5.0,Delivered,,Net Banking
+DEMO-100059,2026-12-01 20:36:38,C1073,Deepa Pillai,Chennai,P018,Herbal Shampoo 500ml,Beauty,3,399.0,0.0,Delivered,,Cash on Delivery
+DEMO-100037,2026-11-18 11:22:43,C1102,Karthik Das,Mumbai,P017,Vitamin C Face Serum,Beauty,2,549.0,10.0,Delivered,,Debit Card
+DEMO-100261,2026-12-11 20:25:05,C1115,Maria Krishnan,Bengaluru,P023,Badminton Racket Pair,Sports & Fitness,1,1999.0,5.0,Pending,,Credit Card
+DEMO-100228,2026-11-30 10:12:46,C1019,Nisha Patel,Kochi,P028,Productivity Planner,Books,2,299.0,10.0,Delivered,,Cash on Delivery
+DEMO-100173,2026-11-17 10:34:09,C1114,Rohan Krishnan,Hyderabad,P028,Productivity Planner,Books,1,299.0,10.0,DELIVERED,,Credit Card
+DEMO-100025,2026-12-01 08:00:43,C1076,Harini Patel,Chennai,P023,Badminton Racket Pair,Sports & Fitness,1,1999.0,5.0,Delivered,,Net Banking
+DEMO-100274,2026-12-04 08:57:04,C1046,Deepa Nair,Delhi,P018,Herbal Shampoo 500ml,Beauty,2,399.0,20.0,Delivered,,Debit Card
+DEMO-100229,2026-11-15 15:57:50,C1037,Aditya Bose,Chennai,P004,Power Bank 20000mAh,Electronics,2,1499.0,0.0,Delivered,,UPI
+DEMO-100084,2026-11-27 21:07:16,C1109,Vivaan Patel,Hyderabad,P015,Cotton Bedsheet Set,Home & Kitchen,3,1299.0,0.0,Delivered,,Credit Card
+DEMO-100096,2026-11-29 10:22:57,C1052,Vivaan Pillai,Pune,P021,Yoga Mat Premium,Sports & Fitness,1,999.0,10.0,Delivered,,UPI
+DEMO-100068,2026-11-27 19:43:13,C1052,Vivaan Pillai,Pune,P014,Air Fryer 4L,Home & Kitchen,1,5499.0,0.0,Delivered,,UPI
+DEMO-100198,2026-11-30 14:48:43,C1032,Sneha Krishnan,Bengaluru,P001,Wireless Earbuds Pro,Electronics,2,2374.05,0.0,DELIVERED,,Wallet
+DEMO-100194,2026-11-29 17:09:12,C1035,Karthik Khan,Chennai,P007,Cotton Crew T-Shirt,Fashion,2,628.95,0.0,Delivered,,UPI
+DEMO-100180,2026-12-07 22:50:59,C1115,Maria Krishnan,Bengaluru,P002,Smart Watch Active,Electronics,1,3999.0,0.0,Cancelled,Found cheaper elsewhere,Debit Card
+DEMO-100124,2026-11-30 12:19:52,C1052,Vivaan Pillai,Pune,P023,Badminton Racket Pair,Sports & Fitness,2,1999.0,0.0,Shipped,,Credit Card
+DEMO-100091,2026-12-04 10:35:15,C1026,Aditya Khan,Mumbai,P007,Cotton Crew T-Shirt,Fashion,3,569.05,0.0,Shipped,,UPI
+DEMO-100035,2026-11-19 09:08:28,C1052,Vivaan Pillai,Pune,P024,Resistance Band Kit,Sports & Fitness,2,733.95,0.0,Delivered,,UPI
+DEMO-100293,2026-12-10 12:06:04,,Deepa Pillai,Chennai,P013,Non-stick Cookware Set,Home & Kitchen,1,2938.95,0.0,Delivered,,UPI
+DEMO-100197,2026-11-15 21:40:37,C1109,Vivaan Patel,Hyderabad,P023,Badminton Racket Pair,Sports & Fitness,1,1999.0,5.0,Delivered,,Credit Card
+DEMO-100003,2026-11-21 10:46:20,C1063,Deepa Gupta,Ahmedabad,P026,Data Science Handbook,Books,1,899.0,0.0,Delivered,,UPI
+DEMO-100224,2026-11-19 13:19:20,C1113,Joseph Nair,Hyderabad,P002,Smart Watch Active,Electronics,1,4198.95,0.0,Delivered,,UPI
+DEMO-100157,2026-12-12 21:24:56,C1094,Priya Sharma,Delhi,P016,LED Desk Lamp,Home & Kitchen,3,799.0,5.0,Shipped,,Net Banking
+DEMO-100270,2026-11-29 14:02:06,C1087,Naveen Verma,Ahmedabad,P013,Non-stick Cookware Set,Home & Kitchen,1,2938.95,0.0,Delivered,,UPI
+DEMO-100055,2026-12-11 17:24:53,C1057,Joseph Pillai,Jaipur,P021,Yoga Mat Premium,Sports & Fitness,1,0,15.0,Pending,,UPI
+DEMO-100012,2026-12-01 14:25:21,C1082,Vivaan Reddy,Hyderabad,P002,Smart Watch Active,Electronics,1,4198.95,0.0,Delivered,,Credit Card
+DEMO-100181,2026-11-28 09:48:30,C1012,Rohan Reddy,Jaipur,P009,Running Shoes Flex,Fashion,2,2849.05,0.0,Delivered,,Credit Card
+DEMO-100015,2026-11-27 14:02:39,C1073,Deepa Pillai,Chennai,P004,Power Bank 20000mAh,Electronics,1,1424.05,0.0,Delivered,,Wallet
+DEMO-100187,2026-11-24 15:56:10,C1052,Vivaan Pillai,Pune,P022,Adjustable Dumbbell Set,Sports & Fitness,1,4274.05,0.0,Delivered,,Wallet
+DEMO-100154,2026-12-03 14:06:44,C1006,Harini Reddy,Kolkata,P012,Stainless Steel Bottle,Home & Kitchen,1,616.55,0.0,Delivered,,Wallet
+DEMO-100087,2026-12-13 17:36:08,C1074,Arjun Verma,Bengaluru,P028,Productivity Planner,Books,1,299.0,0.0,Shipped,,UPI
+DEMO-100271,2026-11-23 13:33:45,C1118,Ishaan Kumar,Kochi,P002,Smart Watch Active,Electronics,1,3799.05,0.0,Delivered,,Credit Card
+DEMO-100040,2026-12-02 08:50:30,C1086,Arjun Menon,Delhi,P013,Non-stick Cookware Set,Home & Kitchen,2,,10.0,Pending,,Net Banking
+DEMO-100184,2026-11-30 14:05:02,C1052,Vivaan Pillai,Pune,P002,Smart Watch Active,Electronics,1,3799.05,0.0,Pending,,UPI
+DEMO-100000,2026-11-29 18:46:12,C1037,Aditya Bose,Chennai,P002,Smart Watch Active,Electronics,1,3999.0,15.0,Delivered,,UPI
+DEMO-100005,2026-12-05 15:28:48,C1012,Rohan Reddy,Jaipur,P002,Smart Watch Active,Electronics,1,3999.0,15.0,Cancelled,Ordered by mistake,Debit Card
+DEMO-100207,2026-12-11 14:14:43,C1073,Deepa Pillai,Chennai,P028,Productivity Planner,Books,1,284.05,0.0,Cancelled,Found cheaper elsewhere,Credit Card
+DEMO-100199,2026-12-11 19:45:30,C1044,Ishaan Verma,Pune,P021,Yoga Mat Premium,Sports & Fitness,2,1048.95,0.0,Pending,,UPI
+DEMO-100166,2026-12-12 15:41:59,C1103,Fatima Gupta,Bengaluru,P006,Mechanical Keyboard,Electronics,1,3299.0,15.0,Shipped,,Cash on Delivery
+DEMO-100011,2026-11-26 10:57:51,C1025,Harini Verma,Chennai,P016,LED Desk Lamp,Home & Kitchen,1,799.0,0.0,Delivered,,Cash on Delivery
+DEMO-100181,2026-11-28 09:48:30,C1012,Rohan Reddy,Jaipur,P026,Data Science Handbook,Books,2,943.95,0.0,DELIVERED,,Credit Card
+DEMO-100111,2026-11-17 08:10:35,C1006,Harini Reddy,Kolkata,P002,Smart Watch Active,Electronics,2,3999.0,10.0,Pending,,Cash on Delivery
+DEMO-100114,2026-11-20 19:00:26,C1074,Arjun Verma,Bengaluru,P002,Smart Watch Active,Electronics,1,3999.0,5.0,Pending,,Cash on Delivery
+DEMO-100002,2026-11-27 11:56:23,C1010,Maria Thomas,Hyderabad,P021,Yoga Mat Premium,Sports & Fitness,1,999.0,15.0,SHIPPED,,UPI
+DEMO-100090,2026-11-16 11:07:18,C1115,Maria Krishnan,Bengaluru,P028,Productivity Planner,Books,2,299.0,0.0,Delivered,,UPI
+DEMO-100281,2026-11-29 22:56:29,C1045,Ishaan Reddy,Mumbai,P013,Non-stick Cookware Set,Home & Kitchen,1,2799.0,0.0,Cancelled,Delayed delivery,UPI
+DEMO-100233,2026-12-01 15:50:23,C1073,Deepa Pillai,Chennai,P005,4K Action Camera,Electronics,1,8999.0,0.0,Delivered,,Cash on Delivery
+DEMO-100270,2026-11-29 14:02:06,C1087,Naveen Verma,Ahmedabad,P002,Smart Watch Active,Electronics,1,4198.95,0.0,Delivered,,UPI
+DEMO-100023,2026-12-04 21:24:41,C1115,Maria Krishnan,Bengaluru,P024,Resistance Band Kit,Sports & Fitness,1,733.95,15.0,Delivered,,Credit Card
+DEMO-100230,2026-12-03 16:35:29,C1071,Vivaan Krishnan,Jaipur,P004,Power Bank 20000mAh,Electronics,1,1573.95,15.0,Delivered,,Debit Card
+DEMO-100249,2026-11-29 16:53:18,C1071,Vivaan Krishnan,Jaipur,P023,Badminton Racket Pair,Sports & Fitness,1,1999.0,10.0,Shipped,,Cash on Delivery
+DEMO-100038,2026-12-02 08:20:45,C1037,Aditya Bose,Chennai,P013,Non-stick Cookware Set,Home & Kitchen,2,2799.0,0.0,Delivered,,Credit Card
+DEMO-100043,2026-11-22 19:24:20,C1019,Nisha Patel,Kochi,P002,Smart Watch Active,Electronics,1,3799.05,0.0,Shipped,,UPI
+DEMO-100275,2026-11-26 21:09:03,C1012,Rohan Reddy,Jaipur,P002,Smart Watch Active,Electronics,1,3799.05,0.0,Delivered,,UPI
+DEMO-100216,2026-11-26 17:54:35,C1109,Vivaan Patel,Hyderabad,P021,Yoga Mat Premium,Sports & Fitness,1,1048.95,0.0,SHIPPED,,UPI
+DEMO-100169,2026-12-12 16:12:08,C1073,Deepa Pillai,Chennai,P011,Hooded Sweatshirt,Fashion,1,1499.0,0.0,Shipped,,UPI
+DEMO-100285,2026-12-03 16:23:20,C1054,Karthik Mehta,Chennai,P002,Smart Watch Active,Electronics,1,3799.05,0.0,Delivered,,Cash on Delivery
+DEMO-100187,2026-11-24 15:56:10,C1052,Vivaan Pillai,Pune,P028,Productivity Planner,Books,2,299.0,0.0,Delivered,,Wallet
+DEMO-100233,2026-12-01 15:50:23,C1073,Deepa Pillai,Chennai,P012,Stainless Steel Bottle,Home & Kitchen,3,,0.0,Delivered,,Cash on Delivery
+DEMO-100209,2026-11-29 18:24:25,C1006,Harini Reddy,Kolkata,P013,Non-stick Cookware Set,Home & Kitchen,2,2799.0,0.0,Delivered,,Cash on Delivery
+DEMO-100022,2026-11-28 19:58:29,C1039,Maria Nair,Jaipur,P016,LED Desk Lamp,Home & Kitchen,1,799.0,0.0,Returned,,Credit Card
+DEMO-100273,2026-12-07 20:56:50,C1048,Kavya Nair,Chennai,P002,Smart Watch Active,Electronics,2,4198.95,0.0,Cancelled,Out of stock,UPI
+DEMO-100152,2026-12-13 12:17:02,C1109,Vivaan Patel,Hyderabad,P004,Power Bank 20000mAh,Electronics,3,1499.0,5.0,Pending,,UPI
+DEMO-100007,2026-12-13 16:08:22,C1103,Fatima Gupta,Bengaluru,P023,Badminton Racket Pair,Sports & Fitness,2,2098.95,5.0,Cancelled,Ordered by mistake,Credit Card
+DEMO-100001,2026-11-20 09:43:01,C1023,Fatima Verma,Chennai,P023,Badminton Racket Pair,Sports & Fitness,1,1999.0,0.0,Pending,,Cash on Delivery
+DEMO-100106,2026-12-02 19:01:53,C1023,Fatima Verma,Chennai,P028,Productivity Planner,Books,2,313.95,0.0,Delivered,,UPI
+DEMO-100295,2026-12-12 15:56:35,C1074,Arjun Verma,Bengaluru,P018,Herbal Shampoo 500ml,Beauty,1,418.95,10.0,Pending,,Debit Card
+DEMO-100027,2026-11-16 08:54:58,C1010,Maria Thomas,Hyderabad,P011,Hooded Sweatshirt,Fashion,2,1424.05,0.0,Pending,,UPI
+DEMO-100253,2026-11-26 12:28:41,C1109,Vivaan Patel,Hyderabad,P002,Smart Watch Active,Electronics,1,3999.0,0.0,DELIVERED,,Cash on Delivery
+DEMO-100075,2026-11-28 08:24:08,C1115,Maria Krishnan,Bengaluru,P012,Stainless Steel Bottle,Home & Kitchen,3,649.0,10.0,Delivered,,Net Banking
+DEMO-100290,2026-11-26 08:31:07,C1109,Vivaan Patel,Hyderabad,P015,Cotton Bedsheet Set,Home & Kitchen,3,1299.0,0.0,Delivered,,Cash on Delivery
+DEMO-100125,2026-11-15 16:25:23,C1023,Fatima Verma,Chennai,P028,Productivity Planner,Books,1,299.0,0.0,Delivered,,UPI
+DEMO-100007,2026-12-13 16:08:22,C1103,Fatima Gupta,Bengaluru,P004,Power Bank 20000mAh,Electronics,1,1499.0,5.0,Cancelled,Ordered by mistake,Credit Card
+DEMO-100089,2026-11-27 09:05:53,C1037,Aditya Bose,Chennai,P023,Badminton Racket Pair,Sports & Fitness,1,1999.0,0.0,Delivered,,Debit Card
+DEMO-100176,2026-11-21 16:18:20,C1114,Rohan Krishnan,Hyderabad,P013,Non-stick Cookware Set,Home & Kitchen,1,2659.05,5.0,Delivered,,Debit Card
+DEMO-100257,2026-11-16 19:37:58,C1052,Vivaan Pillai,Pune,P011,Hooded Sweatshirt,Fashion,1,1499.0,0.0,Delivered,,UPI
+DEMO-100188,2026-12-08 14:20:34,C1052,Vivaan Pillai,Pune,P002,Smart Watch Active,Electronics,1,3799.05,0.0,Delivered,,UPI
+DEMO-100140,2026-12-04 11:10:27,C1052,Vivaan Pillai,Pune,P002,Smart Watch Active,Electronics,1,3999.0,10.0,Delivered,,UPI
+DEMO-100077,2026-11-20 20:16:05,C1095,Ishaan Singh,Chennai,P002,Smart Watch Active,Electronics,2,3999.0,0.0,Shipped,,UPI
+DEMO-100009,2026-11-15 18:19:27,C1063,Deepa Gupta,Ahmedabad,P013,Non-stick Cookware Set,Home & Kitchen,1,2799.0,5.0,Delivered,,Credit Card
+DEMO-100149,2026-11-30 15:03:17,C1073,Deepa Pillai,Chennai,P015,Cotton Bedsheet Set,Home & Kitchen,3,1363.95,0.0,Cancelled,Out of stock,Credit Card
+DEMO-100052,2026-11-26 12:16:29,C1010,Maria Thomas,Hyderabad,P019,Electric Trimmer,Beauty,1,1599.0,0.0,Delivered,,Cash on Delivery
+DEMO-100155,2026-11-28 22:56:19,C1034,Diya Gupta,Hyderabad,P021,Yoga Mat Premium,Sports & Fitness,1,999.0,5.0,Delivered,,UPI
+DEMO-100225,2026-11-28 09:13:39,C1031,Aditya Krishnan,Pune,P012,Stainless Steel Bottle,Home & Kitchen,1,681.45,0.0,Delivered,,UPI
+DEMO-100032,2026-11-28 14:28:30,C1012,Rohan Reddy,Jaipur,P004,Power Bank 20000mAh,Electronics,1,1424.05,0.0,Delivered,,UPI
+DEMO-100109,2026-11-22 21:40:13,C1001,Siddharth Verma,Mumbai,P011,Hooded Sweatshirt,Fashion,1,1573.95,0.0,Returned,,UPI
+DEMO-100219,2026-11-22 20:54:36,C1053,Ishaan Sharma,Bengaluru,P002,Smart Watch Active,Electronics,1,3999.0,0.0,Delivered,,UPI
+DEMO-100182,2026-11-28 13:06:36,C1037,Aditya Bose,Chennai,P007,Cotton Crew T-Shirt,Fashion,2,599.0,15.0,Delivered,,Cash on Delivery
+DEMO-100052,2026-11-26 12:16:29,C1010,Maria Thomas,Hyderabad,P028,Productivity Planner,Books,3,299.0,0.0,Delivered,,Cash on Delivery
+DEMO-100003,2026-11-21 10:46:20,C1063,Deepa Gupta,Ahmedabad,P028,Productivity Planner,Books,3,299.0,0.0,Delivered,,UPI
+DEMO-100192,2026-11-22 09:08:26,C1109,Vivaan Patel,Hyderabad,P028,Productivity Planner,Books,1,313.95,0.0,Delivered,,UPI
+DEMO-100042,2026-12-09 10:26:07,C1003,Deepa Joshi,Pune,P002,Smart Watch Active,Electronics,1,3999.0,5.0,Delivered,,UPI
+DEMO-100095,2026-12-08 16:40:55,C1109,Vivaan Patel,Hyderabad,P023,Badminton Racket Pair,Sports & Fitness,1,1999.0,0.0,Delivered,,UPI
+DEMO-100044,2026-11-30 10:40:51,C1025,Harini Verma,Chennai,P002,Smart Watch Active,Electronics,1,3999.0,0.0,Delivered,,Debit Card
+DEMO-100043,2026-11-22 19:24:20,C1019,Nisha Patel,Kochi,P021,Yoga Mat Premium,Sports & Fitness,1,999.0,0.0,Shipped,,UPI
+DEMO-100067,2026-11-30 12:15:31,C1037,Aditya Bose,Chennai,P026,Data Science Handbook,Books,2,899.0,0.0,Delivered,,Credit Card
+DEMO-100019,2026-11-30 19:47:57,C1082,Vivaan Reddy,Hyderabad,P004,Power Bank 20000mAh,Electronics,2,1499.0,0.0,Pending,,Wallet
+DEMO-100283,2026-11-16 08:37:11,C1024,Meera Shetty,Mumbai,P023,Badminton Racket Pair,Sports & Fitness,3,1999.0,5.0,Pending,,UPI
+DEMO-100280,2026-11-26 16:43:25,C1074,Arjun Verma,Bengaluru,P028,Productivity Planner,Books,2,299.0,0.0,Delivered,,UPI
+DEMO-100256,2026-12-01 12:36:08,C1037,Aditya Bose,Chennai,P013,Non-stick Cookware Set,Home & Kitchen,1,2659.05,0.0,Pending,,Credit Card
+DEMO-100043,2026-11-22 19:24:20,C1019,Nisha Patel,Kochi,P007,Cotton Crew T-Shirt,Fashion,2,599.0,0.0,Shipped,,UPI
+DEMO-100109,2026-11-22 21:40:13,C1001,Siddharth Verma,Mumbai,P002,Smart Watch Active,Electronics,2,3999.0,0.0,Returned,,UPI
+DEMO-100132,2026-12-11 08:07:29,C1074,Arjun Verma,Bengaluru,P023,Badminton Racket Pair,Sports & Fitness,2,1999.0,0.0,Pending,,Credit Card
+,2026-12-05 12:05:24,C1037,Aditya Bose,Chennai,P002,Smart Watch Active,Electronics,1,3999.0,15.0,Delivered,,Cash on Delivery
+DEMO-100228,2026-11-30 10:12:46,C1019,Nisha Patel,Kochi,P002,Smart Watch Active,Electronics,1,3999.0,10.0,Delivered,,Cash on Delivery
+DEMO-100129,2026-11-28 13:01:07,C1063,Deepa Gupta,Ahmedabad,P013,Non-stick Cookware Set,Home & Kitchen,1,2938.95,10.0,Delivered,,Debit Card
+DEMO-100090,2026-11-16 11:07:18,C1115,Maria Krishnan,Bengaluru,P007,Cotton Crew T-Shirt,Fashion,1,628.95,0.0,Delivered,,UPI
+DEMO-100045,2026-12-04 21:52:25,C1010,Maria Thomas,Hyderabad,P011,Hooded Sweatshirt,Fashion,2,1499.0,0.0,Delivered,,UPI
+DEMO-100108,2026-11-26 22:35:34,C1012,Rohan Reddy,Jaipur,P002,Smart Watch Active,Electronics,2,3999.0,0.0,Delivered,,Debit Card
+DEMO-100162,2026-12-13 17:31:19,C1055,Manoj Khan,Delhi,P023,Badminton Racket Pair,Sports & Fitness,3,1899.05,0.0,Pending,,Credit Card
+DEMO-100153,2026-11-19 11:21:26,C1080,Rohan Nair,Chennai,P002,Smart Watch Active,Electronics,1,3999.0,15.0,Delivered,,Cash on Delivery
+DEMO-100075,2026-11-28 08:24:08,C1115,Maria Krishnan,Bengaluru,P002,Smart Watch Active,Electronics,1,4198.95,10.0,Delivered,,Net Banking
+DEMO-100135,2026-11-27 14:40:57,C1037,Aditya Bose,Chennai,P002,Smart Watch Active,Electronics,1,4198.95,5.0,Delivered,,Cash on Delivery
+DEMO-100122,2026-11-27 17:49:39,C1118,Ishaan Kumar,Kochi,P002,Smart Watch Active,Electronics,2,3999.0,10.0,Delivered,,Credit Card
+DEMO-100013,2026-12-05 21:43:18,C1015,Imran Kumar,Kolkata,P002,Smart Watch Active,Electronics,1,3999.0,10.0,Shipped,,UPI
+DEMO-100253,2026-11-26 12:28:41,C1109,Vivaan Patel,Hyderabad,P017,Vitamin C Face Serum,Beauty,1,549.0,0.0,Delivered,,Cash on Delivery
+DEMO-100266,2026-11-17 17:29:56,C1037,Aditya Bose,Chennai,P004,Power Bank 20000mAh,Electronics,2,1499.0,20.0,Returned,,Credit Card
+DEMO-100075,2026-11-28 08:24:08,C1115,Maria Krishnan,Bengaluru,P028,Productivity Planner,Books,3,313.95,10.0,Delivered,,Net Banking
+DEMO-100247,2026-11-26 19:53:47,C1074,Arjun Verma,Bengaluru,P012,Stainless Steel Bottle,Home & Kitchen,1,649.0,10.0,Delivered,,UPI
+DEMO-100248,2026-12-03 17:14:05,C1052,Vivaan Pillai,Pune,P011,Hooded Sweatshirt,Fashion,1,1499.0,0.0,Delivered,,UPI
+DEMO-100274,2026-12-04 08:57:04,C1046,Deepa Nair,Delhi,P011,Hooded Sweatshirt,Fashion,1,1499.0,20.0,Delivered,,Debit Card
+DEMO-100295,2026-12-12 15:56:35,C1074,Arjun Verma,Bengaluru,P006,Mechanical Keyboard,Electronics,1,3299.0,10.0,Pending,,Debit Card
+DEMO-100205,2026-12-10 17:33:43,C1118,Ishaan Kumar,Kochi,P001,Wireless Earbuds Pro,Electronics,2,2499.0,0.0,Delivered,,Net Banking
+DEMO-100130,2026-12-13 18:10:09,C1105,Harini Singh,Jaipur,P027,Kids Story Collection,Books,1,449.0,0.0,Shipped,,UPI
+DEMO-100029,2026-11-29 16:37:36,C1052,Vivaan Pillai,Pune,P008,Slim Fit Jeans,Fashion,2,1799.0,10.0,Shipped,,Debit Card
+DEMO-100228,2026-11-30 10:12:46,C1019,Nisha Patel,Kochi,P013,Non-stick Cookware Set,Home & Kitchen,2,2938.95,10.0,Delivered,,Cash on Delivery
+DEMO-100294,2026-12-11 08:15:39,C1024,Meera Shetty,Mumbai,P007,Cotton Crew T-Shirt,Fashion,2,569.05,0.0,Cancelled,Changed mind,UPI
+DEMO-100067,2026-11-30 12:15:31,C1037,Aditya Bose,Chennai,P028,Productivity Planner,Books,2,299.0,0.0,Delivered,,Credit Card
+DEMO-100123,2026-12-09 08:10:58,C1073,Deepa Pillai,Chennai,P010,Leather Wallet,Fashion,1,854.05,0.0,Delivered,,Debit Card
+DEMO-100223,2026-12-06 17:07:16,C1052,Vivaan Pillai,Pune,P023,Badminton Racket Pair,Sports & Fitness,1,1999.0,15.0,Shipped,,UPI
+DEMO-100258,2026-11-26 16:19:24,C1037,Aditya Bose,Chennai,P011,Hooded Sweatshirt,Fashion,2,1424.05,0.0,Delivered,,UPI
+DEMO-100000,2026-11-29 18:46:12,C1037,Aditya Bose,Chennai,P002,Smart Watch Active,Electronics,1,3999.0,15.0,Delivered,,UPI
+DEMO-100170,2026-12-12 22:08:11,C1009,Sneha Shetty,Mumbai,P002,Smart Watch Active,Electronics,1,3999.0,0.0,Shipped,,Debit Card
+DEMO-100083,2026-11-19 11:23:02,C1063,Deepa Gupta,Ahmedabad,P017,Vitamin C Face Serum,Beauty,1,576.45,0.0,Pending,,Credit Card
+DEMO-100211,2026-12-10 13:31:23,C1023,Fatima Verma,Chennai,P007,Cotton Crew T-Shirt,Fashion,2,599.0,20.0,Returned,,UPI
+DEMO-100110,2026-11-19 20:07:23,C1063,Deepa Gupta,Ahmedabad,P013,Non-stick Cookware Set,Home & Kitchen,1,2659.05,0.0,Delivered,,UPI
+DEMO-100065,2026-11-23 21:52:10,C1037,Aditya Bose,Chennai,P013,Non-stick Cookware Set,Home & Kitchen,2,2799.0,20.0,Delivered,,Credit Card
+DEMO-100100,2026-12-13 11:47:54,C1098,Pooja Patel,Delhi,P009,Running Shoes Flex,Fashion,1,2849.05,5.0,Pending,,Debit Card
+DEMO-100001,2026-11-20 09:43:01,C1023,Fatima Verma,Chennai,P014,Air Fryer 4L,Home & Kitchen,1,5773.95,0.0,Pending,,Cash on Delivery
+DEMO-100128,2026-11-19 21:05:12,C1092,Rohan Rao,Kochi,P023,Badminton Racket Pair,Sports & Fitness,1,1999.0,0.0,Delivered,,UPI
+DEMO-100117,2026-11-28 10:14:02,C1012,Rohan Reddy,Jaipur,P014,Air Fryer 4L,Home & Kitchen,1,5773.95,20.0,Delivered,,UPI
+DEMO-100239,2026-12-07 11:32:28,C1012,Rohan Reddy,Jaipur,P011,Hooded Sweatshirt,Fashion,1,1573.95,0.0,Delivered,,Credit Card
+DEMO-100194,2026-11-29 17:09:12,C1035,Karthik Khan,Chennai,P002,Smart Watch Active,Electronics,1,4198.95,0.0,Delivered,,UPI
+DEMO-100036,2026-12-01 08:30:34,C1109,Vivaan Patel,Hyderabad,P002,Smart Watch Active,Electronics,1,3799.05,0.0,Cancelled,Delayed delivery,Debit Card
+DEMO-100226,2026-12-10 14:06:10,C1010,Maria Thomas,Hyderabad,P002,Smart Watch Active,Electronics,1,3799.05,0.0,Shipped,,UPI
+DEMO-100238,2026-12-11 08:00:11,C1022,Fatima Iyer,Mumbai,P020,Perfume Gift Set,Beauty,1,1899.0,0.0,Shipped,,Cash on Delivery
+DEMO-100265,2026-12-04 09:14:56,C1114,Rohan Krishnan,Hyderabad,P007,Cotton Crew T-Shirt,Fashion,1,599.0,0.0,Delivered,,Cash on Delivery
+DEMO-100208,2026-11-23 14:09:45,C1033,Divya Joshi,Mumbai,P023,Badminton Racket Pair,Sports & Fitness,1,1999.0,10.0,Delivered,,UPI
+DEMO-100103,2026-12-09 17:37:01,C1037,Aditya Bose,Chennai,P013,Non-stick Cookware Set,Home & Kitchen,1,2799.0,10.0,Delivered,,Debit Card
+DEMO-100066,2026-12-12 21:52:52,C1063,Deepa Gupta,Ahmedabad,P002,Smart Watch Active,Electronics,1,4198.95,0.0,Pending,,Cash on Delivery
+DEMO-100202,2026-11-26 20:59:28,C1093,Imran Mehta,Bengaluru,P013,Non-stick Cookware Set,Home & Kitchen,1,2659.05,0.0,Cancelled,Ordered by mistake,UPI
+DEMO-100056,2026-11-26 14:43:24,C1022,Fatima Iyer,Mumbai,P002,Smart Watch Active,Electronics,1,3999.0,5.0,Shipped,,Debit Card
+DEMO-100185,2026-11-26 12:18:04,C1043,Divya Reddy,Bengaluru,P013,Non-stick Cookware Set,Home & Kitchen,1,2799.0,0.0,Delivered,,Cash on Delivery
+DEMO-100256,2026-12-01 12:36:08,C1037,Aditya Bose,Chennai,P023,Badminton Racket Pair,Sports & Fitness,3,1999.0,0.0,Pending,,Credit Card
+DEMO-100136,2026-11-18 12:27:04,C1099,Sneha Singh,Chennai,P006,Mechanical Keyboard,Electronics,1,3299.0,0.0,Shipped,,UPI
+DEMO-100028,2026-11-27 15:55:08,C1119,Maria Khan,Pune,P002,Smart Watch Active,Electronics,1,3999.0,20.0,DELIVERED,,Cash on Delivery
+DEMO-100093,2026-11-28 20:28:28,C1028,Sneha Gupta,Kolkata,P021,Yoga Mat Premium,Sports & Fitness,-1,949.05,0.0,Delivered,,Net Banking
+DEMO-100014,2026-12-09 18:45:00,C1012,Rohan Reddy,Jaipur,P002,Smart Watch Active,Electronics,1,3999.0,0.0,Returned,,Net Banking
+DEMO-100191,2026-11-22 14:51:09,C1086,Arjun Menon,Delhi,P010,Leather Wallet,Fashion,1,899.0,0.0,Delivered,,Cash on Delivery
+DEMO-100204,2026-11-15 11:52:53,C1010,Maria Thomas,Hyderabad,P022,Adjustable Dumbbell Set,Sports & Fitness,2,4499.0,0.0,Delivered,,UPI
+DEMO-100283,2026-11-16 08:37:11,C1024,Meera Shetty,Mumbai,P026,Data Science Handbook,Books,1,899.0,5.0,Pending,,UPI
+DEMO-100190,2026-11-27 13:06:54,C1109,Vivaan Patel,Hyderabad,P016,LED Desk Lamp,Home & Kitchen,2,799.0,0.0,Delivered,,UPI
+DEMO-100017,2026-11-18 16:08:09,C1024,Meera Shetty,Mumbai,P011,Hooded Sweatshirt,Fashion,1,1499.0,0.0,Delivered,,Cash on Delivery
+DEMO-100146,2026-11-29 11:03:48,C1092,Rohan Rao,Kochi,P002,,Electronics,2,3999.0,0.0,Delivered,,Debit Card
+DEMO-100003,2026-11-21 10:46:20,C1063,Deepa Gupta,Ahmedabad,P005,4K Action Camera,Electronics,1,8549.05,0.0,Delivered,,UPI
+DEMO-100209,2026-11-29 18:24:25,C1006,Harini Reddy,Kolkata,P012,Stainless Steel Bottle,Home & Kitchen,3,616.55,0.0,Delivered,,Cash on Delivery
+DEMO-100283,2026-11-16 08:37:11,C1024,Meera Shetty,Mumbai,P002,Smart Watch Active,Electronics,2,3999.0,5.0,Pending,,UPI
+DEMO-100242,2026-12-05 19:27:16,C1039,Maria Nair,Jaipur,P004,Power Bank 20000mAh,Electronics,2,1499.0,10.0,Delivered,,UPI
+DEMO-100081,2026-11-29 10:06:52,C1037,Aditya Bose,Chennai,P023,Badminton Racket Pair,Sports & Fitness,3,1999.0,0.0,Delivered,,UPI
+DEMO-100206,2026-12-05 21:06:39,C1037,Aditya Bose,Chennai,P024,Resistance Band Kit,Sports & Fitness,2,699.0,0.0,Shipped,,Debit Card
+DEMO-100241,2026-12-11 22:37:27,C1012,Rohan Reddy,Jaipur,P021,Yoga Mat Premium,Sports & Fitness,1,,15.0,Shipped,,Credit Card
+DEMO-100202,2026-11-26 20:59:28,C1093,Imran Mehta,Bengaluru,P001,Wireless Earbuds Pro,Electronics,1,2623.95,0.0,Cancelled,Ordered by mistake,UPI
+DEMO-100154,2026-12-03 14:06:44,C1006,Harini Reddy,Kolkata,P002,Smart Watch Active,Electronics,2,3999.0,0.0,Delivered,,Wallet
+DEMO-100279,2026-11-29 12:39:34,C1077,Kavya Krishnan,Ahmedabad,P009,Running Shoes Flex,Fashion,1,2999.0,5.0,DELIVERED,,UPI
+DEMO-100169,2026-12-12 16:12:08,C1073,Deepa Pillai,Chennai,P010,Leather Wallet,Fashion,2,943.95,0.0,Shipped,,UPI
+DEMO-100042,2026-12-09 10:26:07,C1003,Deepa Joshi,Pune,P004,Power Bank 20000mAh,Electronics,3,1499.0,5.0,Delivered,,UPI
+DEMO-100200,2026-12-06 15:34:17,C1037,Aditya Bose,Chennai,P007,Cotton Crew T-Shirt,Fashion,2,599.0,0.0,Delivered,,Debit Card
+DEMO-100254,2026-12-05 10:06:08,C1012,Rohan Reddy,Jaipur,P006,Mechanical Keyboard,Electronics,2,3134.05,0.0,Delivered,,UPI
+DEMO-100292,2026-12-13 17:15:25,C1037,Aditya Bose,Chennai,P026,Data Science Handbook,Books,1,899.0,20.0,Shipped,,Cash on Delivery
+DEMO-100201,2026-11-19 13:36:45,C1006,Harini Reddy,Kolkata,P002,Smart Watch Active,Electronics,1,3999.0,0.0,Returned,,Debit Card
+DEMO-100191,2026-11-22 14:51:09,C1086,Arjun Menon,Delhi,P002,Smart Watch Active,Electronics,2,3999.0,0.0,Delivered,,Cash on Delivery
+DEMO-100063,2026-12-11 10:08:25,C1037,Aditya Bose,Chennai,P003,Bluetooth Speaker Mini,Electronics,1,1799.0,0.0,Pending,,UPI
+DEMO-100268,2026-11-30 15:50:06,C1051,Naveen Bose,Pune,P006,Mechanical Keyboard,Electronics,1,3134.05,0.0,Delivered,,UPI
+DEMO-100235,2026-12-01 17:46:38,C1009,Sneha Shetty,Mumbai,P028,Productivity Planner,Books,3,284.05,0.0,Delivered,,UPI
+DEMO-100014,2026-12-09 18:45:00,C1012,Rohan Reddy,Jaipur,P019,Electric Trimmer,Beauty,1,1599.0,0.0,Returned,,Net Banking
+DEMO-100143,2026-12-08 20:33:03,C1052,Vivaan Pillai,Pune,P006,Mechanical Keyboard,Electronics,1,3299.0,10.0,Pending,,Wallet
+DEMO-100258,2026-11-26 16:19:24,C1037,Aditya Bose,Chennai,P013,Non-stick Cookware Set,Home & Kitchen,2,2938.95,0.0,Delivered,,UPI
+DEMO-100167,2026-12-09 10:28:41,C1024,Meera Shetty,Mumbai,P009,Running Shoes Flex,Fashion,1,2999.0,10.0,Delivered,,Credit Card
+DEMO-100147,2026-11-29 11:03:43,C1077,Kavya Krishnan,Ahmedabad,P002,Smart Watch Active,Electronics,2,3999.0,0.0,Delivered,,Credit Card
+DEMO-100205,2026-12-10 17:33:43,C1118,Ishaan Kumar,Kochi,P004,Power Bank 20000mAh,Electronics,2,1424.05,0.0,Delivered,,Net Banking
+DEMO-100074,2026-11-28 15:09:53,C1003,Deepa Joshi,Pune,P028,Productivity Planner,Books,1,299.0,0.0,Cancelled,Delayed delivery,UPI
+DEMO-100171,2026-11-28 22:58:52,C1003,Deepa Joshi,Pune,P015,Cotton Bedsheet Set,Home & Kitchen,1,1234.05,15.0,Delivered,,Cash on Delivery
+DEMO-100299,2026-11-26 10:06:12,C1037,Aditya Bose,Chennai,P023,Badminton Racket Pair,Sports & Fitness,2,2098.95,5.0,Delivered,,Credit Card
+DEMO-100041,2026-11-26 12:16:20,C1081,Kavya Khan,Pune,P004,Power Bank 20000mAh,Electronics,2,1499.0,0.0,Delivered,,UPI
+DEMO-100250,2026-12-10 14:09:12,C1118,Ishaan Kumar,Kochi,P011,Hooded Sweatshirt,Fashion,2,1499.0,10.0,Returned,,Credit Card
+DEMO-100262,2026-11-24 18:31:27,C1011,Diya Rao,Bengaluru,P023,Badminton Racket Pair,Sports & Fitness,2,1999.0,0.0,Delivered,,UPI
+DEMO-100194,2026-11-29 17:09:12,C1035,Karthik Khan,Chennai,P016,LED Desk Lamp,Home & Kitchen,1,0,0.0,Delivered,,UPI
+DEMO-100046,2026-11-29 22:41:36,C1032,Sneha Krishnan,Bengaluru,P009,Running Shoes Flex,Fashion,2,2849.05,5.0,Delivered,,Credit Card
+DEMO-100109,2026-11-22 21:40:13,C1001,Siddharth Verma,Mumbai,P023,Badminton Racket Pair,Sports & Fitness,2,1999.0,0.0,Returned,,UPI
+DEMO-100101,2026-11-26 13:22:21,C1073,Deepa Pillai,Chennai,P014,Air Fryer 4L,Home & Kitchen,1,5499.0,15.0,Delivered,,UPI
+DEMO-100069,2026-12-04 18:18:33,C1062,Kavya Shetty,Mumbai,P013,Non-stick Cookware Set,Home & Kitchen,1,2799.0,5.0,Pending,,Net Banking
+DEMO-100007,2026-12-13 16:08:22,C1103,Fatima Gupta,Bengaluru,P011,Hooded Sweatshirt,Fashion,3,1424.05,5.0,Cancelled,Ordered by mistake,Credit Card
+DEMO-100137,2026-12-08 09:02:24,C1039,Maria Nair,Jaipur,P016,LED Desk Lamp,Home & Kitchen,2,799.0,0.0,Shipped,,Net Banking
+DEMO-100210,2026-11-20 17:11:30,C1109,Vivaan Patel,Hyderabad,P018,Herbal Shampoo 500ml,Beauty,2,379.05,0.0,Delivered,,Credit Card
+DEMO-100282,2026-12-12 21:35:18,C1073,Deepa Pillai,Chennai,P018,Herbal Shampoo 500ml,Beauty,3,399.0,0.0,Pending,,UPI
+DEMO-100061,2026-11-22 16:50:08,C1118,Ishaan Kumar,Kochi,P023,Badminton Racket Pair,Sports & Fitness,3,1999.0,0.0,Delivered,,Debit Card
+DEMO-100131,2026-11-21 13:12:18,C1037,Aditya Bose,Chennai,P028,Productivity Planner,Books,1,299.0,0.0,Delivered,,Wallet
+DEMO-100037,2026-11-18 11:22:43,C1102,Karthik Das,Mumbai,P021,Yoga Mat Premium,Sports & Fitness,1,1048.95,10.0,Delivered,,Debit Card
+DEMO-100174,2026-11-19 17:07:23,C1073,Deepa Pillai,Chennai,P007,Cotton Crew T-Shirt,Fashion,3,569.05,0.0,Delivered,,Credit Card
+DEMO-100299,2026-11-26 10:06:12,C1037,Aditya Bose,Chennai,P021,Yoga Mat Premium,Sports & Fitness,1,999.0,5.0,Delivered,,Credit Card
+DEMO-100004,2026-12-05 22:08:50,C1099,Sneha Singh,Chennai,P016,LED Desk Lamp,Home & Kitchen,1,799.0,5.0,Delivered,,Cash on Delivery
+DEMO-100121,2026-11-27 17:16:56,C1073,Deepa Pillai,Chennai,P013,Non-stick Cookware Set,Home & Kitchen,2,2938.95,5.0,Returned,,UPI
+DEMO-100226,2026-12-10 14:06:10,C1010,Maria Thomas,Hyderabad,P006,Mechanical Keyboard,Electronics,1,3299.0,0.0,Shipped,,UPI
+DEMO-100223,2026-12-06 17:07:16,C1052,Vivaan Pillai,Pune,P011,Hooded Sweatshirt,Fashion,2,1499.0,15.0,Shipped,,UPI
+DEMO-100052,2026-11-26 12:16:29,C1010,Maria Thomas,Hyderabad,P002,Smart Watch Active,Electronics,1,3799.05,0.0,Delivered,,Cash on Delivery
+DEMO-100091,2026-12-04 10:35:15,C1026,Aditya Khan,Mumbai,P019,Electric Trimmer,Beauty,3,1519.05,0.0,???,,UPI
+DEMO-100082,2026-12-13 08:36:14,C1039,Maria Nair,Jaipur,P013,Non-stick Cookware Set,Home & Kitchen,1,2799.0,0.0,Shipped,,Credit Card
+DEMO-100252,2026-11-29 20:11:07,C1074,Arjun Verma,Bengaluru,P023,Badminton Racket Pair,Sports & Fitness,1,1899.05,0.0,Cancelled,Changed mind,Cash on Delivery
+DEMO-100268,2026-11-30 15:50:06,C1051,Naveen Bose,Pune,P021,Yoga Mat Premium,Sports & Fitness,2,999.0,0.0,Delivered,,UPI
+DEMO-100160,2026-12-05 19:04:47,C1017,Maria Singh,Bengaluru,P028,Productivity Planner,Books,1,299.0,0.0,Delivered,,UPI
+DEMO-100141,2026-12-10 20:17:36,C1001,Siddharth Verma,Mumbai,P002,Smart Watch Active,Electronics,1,3999.0,0.0,Delivered,,Debit Card
+DEMO-100213,2027-03-15 10:00:00,C1114,Rohan Krishnan,Hyderabad,P002,Smart Watch Active,Electronics,1,4198.95,0.0,Delivered,,Credit Card
+DEMO-100165,2026-12-01 16:29:51,C1037,Aditya Bose,Chennai,P023,,Sports & Fitness,3,1999.0,5.0,Delivered,,UPI
+DEMO-100008,2026-11-30 22:17:55,C1072,Harini Krishnan,Mumbai,P004,Power Bank 20000mAh,Electronics,1,1499.0,5.0,Delivered,,Net Banking
+DEMO-100006,2026-12-04 14:59:01,C1066,Maria Patel,Hyderabad,P008,Slim Fit Jeans,Fashion,1,1799.0,0.0,Pending,,UPI
+DEMO-100026,2026-11-28 17:22:47,C1006,Harini Reddy,Kolkata,P002,Smart Watch Active,Electronics,2,3999.0,15.0,Cancelled,Found cheaper elsewhere,UPI
+DEMO-100038,2026-12-02 08:20:45,C1037,Aditya Bose,Chennai,P026,Data Science Handbook,Books,1,899.0,0.0,Delivered,,Credit Card
+DEMO-100120,2026-11-28 20:00:27,C1073,Deepa Pillai,Chennai,P013,Non-stick Cookware Set,Home & Kitchen,1,2799.0,0.0,Delivered,,Debit Card
+DEMO-100111,2026-11-17 08:10:35,C1006,Harini Reddy,Kolkata,P023,Badminton Racket Pair,Sports & Fitness,1,1899.05,10.0,Pending,,Cash on Delivery
+DEMO-100233,2026-12-01 15:50:23,C1073,Deepa Pillai,Chennai,P028,Productivity Planner,Books,2,299.0,0.0,Delivered,,Cash on Delivery
+DEMO-100118,2026-11-15 12:27:44,C1108,Naveen Sharma,Mumbai,P023,Badminton Racket Pair,Sports & Fitness,1,1899.05,0.0,Delivered,,UPI
+DEMO-100189,2026-12-13 14:06:39,C1054,Karthik Mehta,Chennai,P024,Resistance Band Kit,Sports & Fitness,1,664.05,0.0,Pending,,Net Banking
+DEMO-100029,2026-11-29 16:37:36,C1052,Vivaan Pillai,Pune,P002,Smart Watch Active,Electronics,1,3999.0,10.0,Shipped,,Debit Card
+DEMO-100265,2026-12-04 09:14:56,C1114,Rohan Krishnan,Hyderabad,P002,Smart Watch Active,Electronics,2,3799.05,0.0,Delivered,,Cash on Delivery
+DEMO-100291,2026-12-06 20:34:45,C1009,Sneha Shetty,Mumbai,P021,Yoga Mat Premium,Sports & Fitness,3,949.05,0.0,Delivered,,UPI
+DEMO-100021,2026-12-13 21:51:36,C1092,Rohan Rao,Kochi,P002,Smart Watch Active,Electronics,1,3999.0,5.0,Shipped,,UPI
+DEMO-100010,2026-11-27 13:19:46,C1114,Rohan Krishnan,Hyderabad,P006,Mechanical Keyboard,Electronics,1,3299.0,5.0,Delivered,,Credit Card
+DEMO-100156,2026-11-28 11:14:50,C1037,Aditya Bose,Chennai,P025,Bestseller Fiction Novel,Books,2,331.55,5.0,Delivered,,Credit Card
+DEMO-100050,2026-12-07 08:50:03,C1075,Lakshmi Singh,Delhi,P023,Badminton Racket Pair,Sports & Fitness,3,1999.0,15.0,Delivered,,UPI
+DEMO-100193,2026-11-16 16:05:04,C1036,Lakshmi Bose,Bengaluru,P024,Resistance Band Kit,Sports & Fitness,1,664.05,0.0,Delivered,,Cash on Delivery
+DEMO-100150,2026-11-30 20:18:32,C1012,Rohan Reddy,Jaipur,P018,Herbal Shampoo 500ml,Beauty,2,399.0,10.0,Delivered,,UPI
+DEMO-100126,2026-12-12 14:00:16,C1119,Maria Khan,Pune,P014,Air Fryer 4L,Home & Kitchen,2,5499.0,20.0,Cancelled,Found cheaper elsewhere,Cash on Delivery
+DEMO-100006,2026-12-04 14:59:01,C1066,Maria Patel,Hyderabad,P021,Yoga Mat Premium,Sports & Fitness,2,1048.95,0.0,Pending,,UPI
+DEMO-100295,2026-12-12 15:56:35,C1074,Arjun Verma,Bengaluru,P004,Power Bank 20000mAh,Electronics,1,1499.0,10.0,Pending,,Debit Card
+DEMO-100183,2026-11-29 11:07:23,C1063,Deepa Gupta,Ahmedabad,P013,Non-stick Cookware Set,Home & Kitchen,1,2799.0,0.0,Shipped,,Net Banking
+DEMO-100116,2026-12-05 12:05:24,C1037,Aditya Bose,Chennai,P012,Stainless Steel Bottle,Home & Kitchen,1,681.45,15.0,Delivered,,Cash on Delivery
+DEMO-100227,2026-11-26 20:16:52,C1065,Divya Gupta,Hyderabad,P002,Smart Watch Active,Electronics,2,3999.0,10.0,Delivered,,UPI
+DEMO-100144,2026-12-08 19:52:00,C1063,Deepa Gupta,Ahmedabad,P015,Cotton Bedsheet Set,Home & Kitchen,1,1363.95,0.0,Delivered,,Credit Card
+DEMO-100176,2026-11-21 16:18:20,C1114,Rohan Krishnan,Hyderabad,P023,Badminton Racket Pair,Sports & Fitness,3,1999.0,5.0,Delivered,,Debit Card
+DEMO-100104,2026-11-29 13:14:26,C1052,Vivaan Pillai,Pune,P006,Mechanical Keyboard,Electronics,2,3299.0,5.0,Delivered,,Credit Card
+DEMO-100299,2026-11-26 10:06:12,C1037,Aditya Bose,Chennai,P002,Smart Watch Active,Electronics,1,3999.0,5.0,Delivered,,Credit Card
+DEMO-100060,2026-11-18 21:57:42,C1059,Lakshmi Krishnan,Mumbai,P012,Stainless Steel Bottle,Home & Kitchen,3,649.0,0.0,Cancelled,Payment issue,Net Banking
+DEMO-100049,2026-11-25 21:44:29,C1073,Deepa Pillai,Chennai,P019,Electric Trimmer,Beauty,2,1519.05,10.0,Delivered,,Cash on Delivery
+DEMO-100237,2026-12-05 20:24:17,C1012,Rohan Reddy,Jaipur,P019,Electric Trimmer,Beauty,1,1599.0,10.0,Delivered,,Credit Card
+DEMO-100090,2026-11-16 11:07:18,C1115,Maria Krishnan,Bengaluru,P023,Badminton Racket Pair,Sports & Fitness,1,1999.0,0.0,Delivered,,UPI
