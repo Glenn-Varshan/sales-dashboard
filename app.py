@@ -8,8 +8,8 @@ from pathlib import Path
 import pandas as pd
 import streamlit as st
 
-import analytics as a
-import charts as ch
+import analytics
+import charts
 from report import build_report
 
 st.set_page_config(page_title="Sales dashboard", page_icon="📊", layout="wide")
@@ -72,7 +72,7 @@ def card(label: str, value: str, sub: str = "", chip: str = "", tone: str = "", 
 
 
 def change_chip(new: float, old: float | None, higher_is_better: bool = True) -> str:
-    ch_ = a.pct_change(new, old) if old is not None else None
+    ch_ = analytics.pct_change(new, old) if old is not None else None
     if ch_ is None:
         return ""
     if abs(ch_) < 0.0005:
@@ -101,8 +101,8 @@ def panel(title: str, subtitle: str = ""):
 
 
 @st.cache_data(show_spinner="Reading and checking your data…")
-def load_and_clean(content: bytes, filename: str, as_of: str) -> a.CleanResult:
-    return a.clean(a.load_table(io.BytesIO(content), filename), today=pd.Timestamp(as_of))
+def load_and_clean(content: bytes, filename: str, as_of: str) -> analytics.CleanResult:
+    return analytics.clean(analytics.load_table(io.BytesIO(content), filename), today=pd.Timestamp(as_of))
 
 
 @st.cache_data(show_spinner="Preparing the Excel report…")
@@ -150,7 +150,7 @@ if content is None:
 
 try:
     res = load_and_clean(content, filename, str(as_of.date()))
-except a.DataFormatError as exc:
+except analytics.DataFormatError as exc:
     st.error(str(exc))
     st.stop()
 
@@ -191,7 +191,20 @@ with st.sidebar:
     symbol = st.selectbox("Currency symbol", ["₹", "$", "€", "£"])
     style = "indian" if st.radio("Large numbers", ["Lakh / Crore", "Thousand / Million"]) == "Lakh / Crore" else "international"
 
-m = lambda v: a.money(v, symbol, style)
+def format_money(value: float) -> str:
+    """Format a monetary value using the dashboard's selected currency and scale."""
+    return analytics.money(value, symbol, style)
+
+
+def format_money_labels(values: pd.Series) -> list[str]:
+    """Create compact labels for chart values using the selected number scale."""
+    maximum = float(values.max()) if not values.empty else 0.0
+    divisor, suffix = analytics.choose_unit(maximum, style)
+
+    if divisor > 1:
+        return [f"{symbol}{value / divisor:,.1f}{suffix}" for value in values]
+
+    return [f"{symbol}{value:,.0f}" for value in values]
 
 in_cats = res.valid[res.valid["category"].isin(sel)]
 if sel_prods:
@@ -203,10 +216,10 @@ if valid_f.empty:
     st.warning("No orders match these filters. Try a wider date range, or clear the product or customer filter.")
     st.stop()
 
-k = a.kpis(valid_f)
-prev = a.previous_period(in_cats, start, end)
-pk = a.kpis(prev) if prev is not None else None
-auto_freq = a.pick_freq(start, end)
+k = analytics.kpis(valid_f)
+prev = analytics.previous_period(in_cats, start, end)
+pk = analytics.kpis(prev) if prev is not None else None
+auto_freq = analytics.pick_freq(start, end)
 
 with st.sidebar:
     st.markdown("#### Export")
@@ -226,12 +239,12 @@ st.markdown(f'<h1 class="page-title">Sales performance</h1><div class="page-sub"
             f'{filters_note}{"Changes compare with the " + str((end - start).days + 1) + " days before." if pk else ""}</div>',
             unsafe_allow_html=True)
 
-hl = a.build_highlights(valid_f, k, pk, res, symbol, style)
+hl = analytics.build_highlights(valid_f, k, pk, res, symbol, style)
 st.markdown('<div class="hl"><div class="hl-title">What stands out</div><ul>'
             + "".join(f'<li class="{t}">{esc(s)}</li>' for t, s in hl) + "</ul></div>", unsafe_allow_html=True)
 
 # ------------------------------------------------------------------ best-selling product
-bs = a.best_selling(valid_f)
+bs = analytics.best_selling(valid_f)
 if bs is not None:
     share = bs["revenue"] / k["net"] if k["net"] else 0
     st.markdown(
@@ -240,31 +253,31 @@ if bs is not None:
         f'<div class="cat">{esc(bs["category"]) if res.has.get("category") else ""}</div></div>'
         f'<div class="stats">'
         f'<div><div class="num">{bs["units"]:,.0f}</div><div class="lbl">units sold</div></div>'
-        f'<div><div class="num">{m(bs["revenue"])}</div><div class="lbl">net revenue</div></div>'
+        f'<div><div class="num">{format_money(bs["revenue"])}</div><div class="lbl">net revenue</div></div>'
         f'<div><div class="num">{bs["orders"]:,.0f}</div><div class="lbl">orders</div></div>'
-        f'<div><div class="num">{a.pct(share, 0)}</div><div class="lbl">of all net revenue</div></div>'
+        f'<div><div class="num">{analytics.pct(share, 0)}</div><div class="lbl">of all net revenue</div></div>'
         f'</div></div>', unsafe_allow_html=True)
 
 # ------------------------------------------------------------------ KPI cards
 c = st.columns(4)
-c[0].markdown(card("Net revenue", m(k["net"]), "excludes cancelled and returned" if not pk else "",
+c[0].markdown(card("Net revenue", format_money(k["net"]), "excludes cancelled and returned" if not pk else "",
                    change_chip(k["net"], pk["net"] if pk else None)), unsafe_allow_html=True)
 c[1].markdown(card("Orders placed", f"{k['orders']:,.0f}", f"{k['net_orders']:,.0f} counted in revenue" if not pk else "",
                    change_chip(k["orders"], pk["orders"] if pk else None)), unsafe_allow_html=True)
-c[2].markdown(card("Average order value", m(k["aov"]), "per order" if not pk else "",
+c[2].markdown(card("Average order value", format_money(k["aov"]), "per order" if not pk else "",
                    change_chip(k["aov"], pk["aov"] if pk else None)), unsafe_allow_html=True)
 c[3].markdown(card("Customers who bought", f"{k['customers']:,.0f}", "unique buyers" if not pk else "",
                    change_chip(k["customers"], pk["customers"] if pk else None)), unsafe_allow_html=True)
 st.write("")
 c = st.columns(4)
-c[0].markdown(card("Cancellation rate", a.pct(k["cancel_rate"]), f"{k['cancelled_orders']:,.0f} orders cancelled" if not pk else "",
+c[0].markdown(card("Cancellation rate", analytics.pct(k["cancel_rate"]), f"{k['cancelled_orders']:,.0f} orders cancelled" if not pk else "",
                    points_chip(k["cancel_rate"], pk["cancel_rate"] if pk else None),
                    tone="alert" if k["cancel_rate"] >= 0.12 else ""), unsafe_allow_html=True)
-c[1].markdown(card("Sales lost to cancellations", m(k["cancelled_value"]),
-                   f"{a.pct(k['cancelled_value'] / k['gross']) if k['gross'] else '0%'} of gross sales"), unsafe_allow_html=True)
-c[2].markdown(card("Returned orders", f"{k['returned_orders']:,.0f}", f"{a.pct(k['return_rate'])} of orders, worth {m(k['returned_value'])}"),
+c[1].markdown(card("Sales lost to cancellations", format_money(k["cancelled_value"]),
+                   f"{analytics.pct(k['cancelled_value'] / k['gross']) if k['gross'] else '0%'} of gross sales"), unsafe_allow_html=True)
+c[2].markdown(card("Returned orders", f"{k['returned_orders']:,.0f}", f"{analytics.pct(k['return_rate'])} of orders, worth {format_money(k['returned_value'])}"),
               unsafe_allow_html=True)
-c[3].markdown(card("Invalid records", f"{res.invalid_rows:,}", f"{a.pct(res.invalid_pct)} of {res.total_rows:,} rows excluded",
+c[3].markdown(card("Invalid records", f"{res.invalid_rows:,}", f"{analytics.pct(res.invalid_pct)} of {res.total_rows:,} rows excluded",
                    tone="warn" if res.invalid_pct > 0.03 else ""), unsafe_allow_html=True)
 st.write("")
 
@@ -279,37 +292,48 @@ with t_over:
         pick = st.radio("View by", labels, index=codes.index(auto_freq), horizontal=True, key=f"freq_{auto_freq}",
                         label_visibility="collapsed")
         freq = codes[labels.index(pick)]
-        trend = a.sales_trend(valid_f, freq)
-        st.plotly_chart(ch.trend_bar(trend, freq, symbol, style), width="stretch", config=PLOT_CFG)
+        trend = analytics.sales_trend(valid_f, freq)
+        st.plotly_chart(charts.trend_bar(trend, freq, symbol, style), width="stretch", config=PLOT_CFG)
     left, right = st.columns([3, 2])
     with left:
         if res.has.get("category"):
             with panel("Sales by category", "Net revenue per product category."):
-                cs_ = a.category_sales(valid_f)
-                div, suf = a.choose_unit(cs_["revenue"].max(), style)
-                st.plotly_chart(ch.hbar(cs_["category"], cs_["revenue"],
-                                        [f"{symbol}{v / div:,.1f}{suf}" if div > 1 else f"{symbol}{v:,.0f}" for v in cs_["revenue"]]),
-                                width="stretch", config=PLOT_CFG)
+                cs_ = analytics.category_sales(valid_f)
+                st.plotly_chart(
+                    charts.hbar(
+                        cs_["category"],
+                        cs_["revenue"],
+                        format_money_labels(cs_["revenue"]),
+                    ),
+                    width="stretch",
+                    config=PLOT_CFG,
+                )
         else:
             with panel("Sales by category"):
                 st.info("Add a category column to your file to see this chart.")
     with right:
         with panel("Order status", "Share of all orders placed in this period."):
-            st.plotly_chart(ch.donut(a.status_breakdown(valid_f)), width="stretch", config=PLOT_CFG)
+            st.plotly_chart(charts.donut(analytics.status_breakdown(valid_f)), width="stretch", config=PLOT_CFG)
 
 # ------------------------------------------------------------------ Products
 with t_prod:
-    prods = a.product_table(valid_f)
+    prods = analytics.product_table(valid_f)
     with panel("Top 10 products", "Ranked by net revenue or by units sold. Cancelled and returned orders are excluded."):
         by = st.radio("Rank by", ["Revenue", "Units sold"], horizontal=True, label_visibility="collapsed")
         if by == "Revenue":
             top = prods.sort_values("revenue", ascending=False).head(10)
-            div, suf = a.choose_unit(top["revenue"].max(), style)
-            txt = [f"{symbol}{v / div:,.1f}{suf}" if div > 1 else f"{symbol}{v:,.0f}" for v in top["revenue"]]
-            st.plotly_chart(ch.hbar(top["product_name"], top["revenue"], txt), width="stretch", config=PLOT_CFG)
+            st.plotly_chart(
+                charts.hbar(
+                    top["product_name"],
+                    top["revenue"],
+                    format_money_labels(top["revenue"]),
+                ),
+                width="stretch",
+                config=PLOT_CFG,
+            )
         else:
             top = prods.sort_values("units", ascending=False).head(10)
-            st.plotly_chart(ch.hbar(top["product_name"], top["units"], [f"{int(v):,} units" for v in top["units"]]),
+            st.plotly_chart(charts.hbar(top["product_name"], top["units"], [f"{int(v):,} units" for v in top["units"]]),
                             width="stretch", config=PLOT_CFG)
     with panel("All products", "Click a column heading to sort."):
         show = prods.rename(columns={"product_name": "Product", "category": "Category", "revenue": "Net revenue",
@@ -336,32 +360,39 @@ with t_cust:
     if not res.has.get("customer_id"):
         st.info("Add a customer ID or customer email column to your file to see customer insights.")
     else:
-        cust = a.customer_table(valid_f)
-        cs = a.customer_summary(cust)
+        cust = analytics.customer_table(valid_f)
+        cs = analytics.customer_summary(cust)
         cols = st.columns(4)
         cols[0].markdown(card("Customers who bought", f"{cs['customers']:,.0f}", mini=True), unsafe_allow_html=True)
-        cols[1].markdown(card("Repeat customers", a.pct(cs["repeat_rate"], 0), "bought 2 or more times", mini=True), unsafe_allow_html=True)
-        cols[2].markdown(card("Average spend per customer", m(cs["avg_spend"]), f"{cs['avg_orders']:.1f} orders each", mini=True), unsafe_allow_html=True)
-        cols[3].markdown(card("Top 10% of customers", a.pct(cs["top10_share"], 0), "of net revenue", mini=True), unsafe_allow_html=True)
+        cols[1].markdown(card("Repeat customers", analytics.pct(cs["repeat_rate"], 0), "bought 2 or more times", mini=True), unsafe_allow_html=True)
+        cols[2].markdown(card("Average spend per customer", format_money(cs["avg_spend"]), f"{cs['avg_orders']:.1f} orders each", mini=True), unsafe_allow_html=True)
+        cols[3].markdown(card("Top 10% of customers", analytics.pct(cs["top10_share"], 0), "of net revenue", mini=True), unsafe_allow_html=True)
         st.write("")
         l, r = st.columns([3, 2])
         with l:
             with panel("Top 10 customers by spend", "Net revenue from each customer."):
                 top = cust.head(10)
-                div, suf = a.choose_unit(top["spend"].max(), style)
-                names = [f"{n} ({i})" if n != i else str(n) for n, i in zip(top["customer"], top["customer_id"])]
-                st.plotly_chart(ch.hbar(names, top["spend"], [f"{symbol}{v / div:,.1f}{suf}" if div > 1 else f"{symbol}{v:,.0f}" for v in top["spend"]]),
-                                width="stretch", config=PLOT_CFG)
+                names = [
+                    f"{name} ({customer_id})" if name != customer_id else str(name)
+                    for name, customer_id in zip(top["customer"], top["customer_id"])
+                ]
+                st.plotly_chart(
+                    charts.hbar(names, top["spend"], format_money_labels(top["spend"])),
+                    width="stretch",
+                    config=PLOT_CFG,
+                )
         with r:
             with panel("How often customers buy", "Number of customers by orders placed."):
-                f = a.purchase_frequency(cust)
-                st.plotly_chart(ch.count_columns(f["bucket"], f["customers"]), width="stretch", config=PLOT_CFG)
+                f = analytics.purchase_frequency(cust)
+                st.plotly_chart(charts.count_columns(f["bucket"], f["customers"]), width="stretch", config=PLOT_CFG)
         if res.has.get("city"):
             with panel("Sales by city", "Top 10 cities by net revenue."):
-                cy = a.city_sales(valid_f).head(10)
-                div, suf = a.choose_unit(cy["revenue"].max(), style)
-                st.plotly_chart(ch.hbar(cy["city"], cy["revenue"], [f"{symbol}{v / div:,.1f}{suf}" if div > 1 else f"{symbol}{v:,.0f}" for v in cy["revenue"]]),
-                                width="stretch", config=PLOT_CFG)
+                cy = analytics.city_sales(valid_f).head(10)
+                st.plotly_chart(
+                    charts.hbar(cy["city"], cy["revenue"], format_money_labels(cy["revenue"])),
+                    width="stretch",
+                    config=PLOT_CFG,
+                )
         with st.expander("See the top 25 customers"):
             tbl = cust.head(25).rename(columns={"customer_id": "Customer ID", "customer": "Name", "orders": "Orders", "spend": "Total spend",
                                                 "avg_order": "Average order", "last_order": "Last order", "city": "City"})
@@ -373,8 +404,8 @@ with t_cust:
 with t_canc:
     cols = st.columns(3)
     cols[0].markdown(card("Orders cancelled", f"{k['cancelled_orders']:,.0f}", f"of {k['orders']:,.0f} placed", mini=True), unsafe_allow_html=True)
-    cols[1].markdown(card("Cancellation rate", a.pct(k["cancel_rate"]), tone="alert" if k["cancel_rate"] >= 0.12 else "", mini=True), unsafe_allow_html=True)
-    cols[2].markdown(card("Sales lost", m(k["cancelled_value"]), "value of cancelled orders", mini=True), unsafe_allow_html=True)
+    cols[1].markdown(card("Cancellation rate", analytics.pct(k["cancel_rate"]), tone="alert" if k["cancel_rate"] >= 0.12 else "", mini=True), unsafe_allow_html=True)
+    cols[2].markdown(card("Sales lost", format_money(k["cancelled_value"]), "value of cancelled orders", mini=True), unsafe_allow_html=True)
     st.write("")
     if k["cancelled_orders"] == 0:
         st.success("No cancelled orders in this period.")
@@ -382,34 +413,34 @@ with t_canc:
         l, r = st.columns(2)
         with l:
             with panel("Why orders are cancelled", "Number of cancelled orders by reason."):
-                rs = a.cancellation_reasons(valid_f)
+                rs = analytics.cancellation_reasons(valid_f)
                 if res.has.get("cancellation_reason") and not (len(rs) == 1 and rs.iloc[0]["reason"] == "Not given"):
                     share = rs["orders"] / rs["orders"].sum()
-                    cols_ = [ch.RED if i == 0 else "#E8A39D" for i in range(len(rs))]
-                    st.plotly_chart(ch.hbar(rs["reason"], rs["orders"], [f"{n:,} ({s:.0%})" for n, s in zip(rs["orders"], share)], colors=cols_),
+                    cols_ = [charts.RED if i == 0 else "#E8A39D" for i in range(len(rs))]
+                    st.plotly_chart(charts.hbar(rs["reason"], rs["orders"], [f"{n:,} ({s:.0%})" for n, s in zip(rs["orders"], share)], colors=cols_),
                                     width="stretch", config=PLOT_CFG)
                 else:
                     st.info("Add a cancellation reason column to your file to see this chart.")
         with r:
             with panel("Cancellation rate by category", "Share of orders cancelled in each category."):
                 if res.has.get("category"):
-                    cc = a.cancellation_by_category(valid_f)
-                    cols_ = [ch.RED if i == 0 else "#E8A39D" for i in range(len(cc))]
-                    st.plotly_chart(ch.hbar(cc["category"], cc["rate"], [f"{r_:.1%}  ({int(n)} of {int(p)})" for r_, n, p in zip(cc["rate"], cc["cancelled"], cc["placed"])],
+                    cc = analytics.cancellation_by_category(valid_f)
+                    cols_ = [charts.RED if i == 0 else "#E8A39D" for i in range(len(cc))]
+                    st.plotly_chart(charts.hbar(cc["category"], cc["rate"], [f"{r_:.1%}  ({int(n)} of {int(p)})" for r_, n, p in zip(cc["rate"], cc["cancelled"], cc["placed"])],
                                             colors=cols_), width="stretch", config=PLOT_CFG)
                 else:
                     st.info("Add a category column to your file to see this chart.")
         span = (end - start).days + 1
         cfreq = "D" if span <= 14 else ("W" if span <= 200 else "M")
         with panel("Cancellation rate over time", "Share of orders cancelled, by " + {"D": "day", "W": "week", "M": "month"}[cfreq] + ". The dashed line is the period average."):
-            st.plotly_chart(ch.rate_line(a.cancellation_trend(valid_f, cfreq), k["cancel_rate"], cfreq), width="stretch", config=PLOT_CFG)
+            st.plotly_chart(charts.rate_line(analytics.cancellation_trend(valid_f, cfreq), k["cancel_rate"], cfreq), width="stretch", config=PLOT_CFG)
 
 # ------------------------------------------------------------------ Data quality
 with t_dq:
     cols = st.columns(3)
     cols[0].markdown(card("Rows in file", f"{res.total_rows:,}", mini=True), unsafe_allow_html=True)
     cols[1].markdown(card("Rows used in the dashboard", f"{res.total_rows - res.invalid_rows:,}", mini=True), unsafe_allow_html=True)
-    cols[2].markdown(card("Rows excluded", f"{res.invalid_rows:,}", f"{a.pct(res.invalid_pct)} of the file",
+    cols[2].markdown(card("Rows excluded", f"{res.invalid_rows:,}", f"{analytics.pct(res.invalid_pct)} of the file",
                           tone="warn" if res.invalid_pct > 0.03 else "", mini=True), unsafe_allow_html=True)
     st.caption("Data-quality figures cover the whole file and ignore the date, category, product and customer filters, because rows with bad dates cannot be filtered.")
     if res.invalid_rows == 0:
@@ -417,7 +448,7 @@ with t_dq:
     else:
         iss = res.issue_counts
         with panel("What is wrong with the excluded rows", "A row can have more than one problem."):
-            st.plotly_chart(ch.hbar(iss["issue"], iss["rows"], [f"{n:,}" for n in iss["rows"]], color=ch.AMBER),
+            st.plotly_chart(charts.hbar(iss["issue"], iss["rows"], [f"{n:,}" for n in iss["rows"]], color=charts.AMBER),
                             width="stretch", config=PLOT_CFG)
         with panel("Excluded rows", "“Row” is the line number in your original file (the header is row 1)."):
             inv = res.invalid
